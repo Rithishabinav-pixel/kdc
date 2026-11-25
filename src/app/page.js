@@ -596,7 +596,7 @@ This partnership bridges global innovation with local market needs, enabling the
 
             <div  >
               
-            <GsapTitle className="text-center blk_cmmn_tit">
+            <GsapTitle className="text-center blk_cmmn_tit" >
   
   Capabilities That Bring Beauty Packaging to Life. 
 
@@ -904,7 +904,7 @@ This partnership bridges global innovation with local market needs, enabling the
 
                     <div className="glb_crd_cnt">
 
-                        <h4>Local Understanding. <br />Greater Responsiveness.</h4>
+                        <h4>Greater Responsiveness.</h4>
 
                         <p>Combining deep market insights with an established manufacturing presence in India to enable closer collaboration, greater flexibility and responsive execution.</p>
 

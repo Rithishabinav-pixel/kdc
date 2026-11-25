@@ -18,7 +18,7 @@ h1.clr_wht, p.clr_wht {
     /* background-color: #fff; */
 }
 .infrst_hro_img {
-    background-image: url(/assets/img/infrastructure_img.webp);
+    background-image: url(/assets/img/infrastructure_img-nw.webp);
     background-size: contain;
     background-position: center;
     min-height: 670px;

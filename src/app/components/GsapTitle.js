@@ -38,7 +38,7 @@ export default function GsapTitle({ children, className = "" }) {
                 // markers: true,
                 // pin: true,
               }
-            }
+            } 
           );
     
         })
@@ -47,7 +47,7 @@ export default function GsapTitle({ children, className = "" }) {
     
         return () => mm.revert();
         
-      }, []);
+      }, {scope:gsaptitle});
 
     return (
 

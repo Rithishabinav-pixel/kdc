@@ -116,7 +116,7 @@ export default function infrastructure() {
 
                        <div className={styles.infrst_hro_img} data-aos="fade-left">
 
-                             <Image src="/assets/img/infrastructure_img.webp" alt="" width={767} height={669} />
+                             <Image src="/assets/img/infrastructure_img-nw.webp" alt="" width={767} height={669} />
 
                        </div>
 
@@ -258,7 +258,7 @@ With a planned area of approximately <strong>145,000 sq. ft.</strong> and a proj
                      
 
                       <p>
-                      As our Bhilad facility takes shape, we are building on the sustainability commitments and responsible business practices of our parent companies, kdc/one and Clarion Group. Their established approaches to environmental responsibility, governance and community development provide a foundation as we work towards defining our own priorities for responsible manufacturing and packaging.<br /><br />
+                      As our Gujarat facility takes shape, we are building on the sustainability commitments and responsible business practices of our parent companies, kdc/one and Clarion Group. Their established approaches to environmental responsibility, governance and community development provide a foundation as we work towards defining our own priorities for responsible manufacturing and packaging.<br /><br />
 Our approach will continue to evolve as the facility develops. In the meantime, we are drawing on our parent companies’ experience to inform our approach to responsible manufacturing and packaging. 
 
 </p>

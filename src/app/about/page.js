@@ -191,7 +191,7 @@ export default function About() {
 
                    <p className={styles.strgt_txt}>
                   
-                   Bringing world-class beauty innovation and packaging expertise together with Asian manufacturing capabilities to create premium, Made in India solutions for beauty brands.
+                   Bringing world-class beauty innovation and packaging expertise together with Indian manufacturing capabilities to create premium, Made in India solutions for beauty brands.
 
                    </p>
 

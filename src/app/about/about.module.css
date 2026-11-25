@@ -10,8 +10,8 @@
     background-image: url(/assets/img/bb-bg.webp);
     /* min-height: 1080px; */
     background-size: cover;
-    /* background-position: center center; */
-    background-position: 250px 100%;
+    background-position: 90% 100%;
+    /* background-position: 250px 100%; */
     position: relative;
 }
 .abt_hero::before, .cametgthr::before{
@@ -233,6 +233,9 @@ h1.clr_wht, .clr_wht{
      font-size: 24px;
      line-height: 32px; 
     }  
+    .cametgthr::before{ 
+        background: radial-gradient(circle, #0000008c 36%, #000 100%, #ffffff29 80%);
+    }
 }
 
 @media screen and (max-width: 1199px){
