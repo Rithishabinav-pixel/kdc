@@ -330,7 +330,7 @@ Combining international innovation with Clarion's Indian market insights, we bri
 
                   <div className={styles.sub_cnt}>
 
-                    <h3 className="text-center">Skincare Formulations</h3>
+                    <h3 className="text-center">Prestigious Skincare Formulations</h3>
 
                     <p className="text-center width_cstom_gl">Discover a diverse range of skincare formulation possibilities designed to address evolving consumer preferences, skin concerns and product experiences.</p>
 
@@ -363,7 +363,7 @@ Combining international innovation with Clarion's Indian market insights, we bri
 
                   <div className={styles.sub_cnt}>
 
-                    <h3 className="text-center">Haircare Formulations</h3>
+                    <h3 className="text-center">Prestigious Haircare Formulations</h3>
 
                     <p className="text-center width_cstom_gl">Explore innovative haircare solutions combining cleansing performance, conditioning benefits, advanced ingredients and enhanced sensory experiences.</p>
 
