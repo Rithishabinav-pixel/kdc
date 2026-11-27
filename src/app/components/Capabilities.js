@@ -16,7 +16,7 @@ export default function Capabilities({CapData}) {
         modules={[Autoplay, Navigation]} 
         spaceBetween={20}
         // slidesPerView={4.5}
-        loop={true}
+        loop={false}
         autoplay={{
           delay: 3000,
           disableOnInteraction: false,
@@ -44,6 +44,12 @@ export default function Capabilities({CapData}) {
             slidesPerView: 4,
           },
           1900: {
+            slidesPerView: 4,
+          },
+          2000: {
+            slidesPerView: 5,
+          },
+          3600: {
             slidesPerView: 5,
           },
         }}

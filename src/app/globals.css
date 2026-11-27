@@ -556,17 +556,17 @@ h2.slider_caption, h1.bnr_titl {
 }
 footer {
   padding: 120px 0px 0px 0px;
-  background-color: #000;
+  background-color: #F4F3EA;
 }
 footer h2{
   font-size: 64px;
   line-height: 72px;
   font-weight: 200;
-  color: #fff;
+  color: #000;
   text-align: center;
 }
 footer p{
-  color: #fff;
+  color: #000;
   font-weight: 400;
   text-align: center;
   padding: 15px 0px;
@@ -578,7 +578,7 @@ footer p{
   flex-wrap: wrap;
 }
 .br_wdth {
-  border-bottom: 2px solid #ffffff47;
+  border-bottom: 1px solid #2C20D1;
   padding-bottom: 80px;
 }
 .ftr_links {
@@ -590,7 +590,7 @@ footer p{
 }
 
 footer h4, .ftr_links li a{
-   color: #fff;
+   color: #000;
    font-weight: 300;
    font-size: 16px;
    line-height: 24px;
@@ -645,8 +645,11 @@ footer .input_tag input {
   display: flex;
   gap: 15px;
   padding: 0px;
-  justify-content: center;
+  justify-content: end;
   margin-bottom: 0px;
+}
+footer .social_link li img{
+  filter: brightness(10) invert(1);
 }
 .ftr_logo img{
   width: 100%;
@@ -787,9 +790,9 @@ footer .input_tag input {
 }
 .cpb_crd h3{
   color: #fff;
-  font-size: 24px;
-  line-height: 32px;
-  min-height: 60px;
+  font-size: 22px;
+  line-height: 30px;
+  min-height: 35px;
 }
 .cpb_crd {
   position: relative;
@@ -800,7 +803,7 @@ footer .input_tag input {
   line-height: 24px;
   color: #fff;
   font-weight: 400;
-  min-height: 110px;
+  min-height: 120px;
 }
 .cpb_crd .cpb_crd_cnt{
   background-color: #2C20D1;
@@ -1043,7 +1046,7 @@ background: linear-gradient(#00000000 0%, #000000d9 100%);
 
 }
 footer .addr_txt a, footer .addr_txt p{ 
-  color: #fff;
+  color: #000;
   font-size: 16px;
   line-height: 24px;
   font-weight: 400;
@@ -1062,7 +1065,7 @@ footer .addr_txt p{
   padding: 0px;
 }
 footer .addr_txt img{
-  filter: brightness(0) invert(1);
+  filter: brightness(10) invert(1);
 }
 .input-error {
   border-color: red !important;
@@ -1108,8 +1111,19 @@ footer .addr_txt img{
       opacity: 1
   }
 }
-.manufacturing_mbl_vw, .mbl_clarn_cuntr_logo, .mbl_kdc_cuntr_logo{
+.manufacturing_mbl_vw, .mbl_clarn_cuntr_logo, .mbl_kdc_cuntr_logo, .accordion-button:after {
   display: none;
+}
+.accordion-button:not(.collapsed) {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+.accordion-item:has(.accordion-collapse.show) {
+  border-color: #2C20D1;
+}    
+.accordion-header:has(+ .show) button{
+  color: #2C20D1 !important;
+  font-weight: 700;
 }
 
 
@@ -1132,6 +1146,16 @@ footer .addr_txt img{
   }
 }
 
+@media screen and (min-width: 2200px) {
+ p, footer h4, .ftr_links li a, footer .addr_txt a, footer .addr_txt p {
+   font-size: 20px !important;
+   line-height: 28px !important;
+  }
+  .global_thinking p{
+    margin-left: 60px;
+  }
+}
+
 @media screen and (max-width: 1600px){
   div.container {
     max-width: 100%;
@@ -1142,7 +1166,7 @@ footer .addr_txt img{
     line-height: 78px;
   }
   .slider_section {
-    background-size: 55%;
+    background-size: 48%;
     background-position: 100% 100%;
   }
 }
@@ -1201,6 +1225,9 @@ footer .addr_txt img{
 }
 
 @media screen and (max-width: 1400px){
+  .slider_section {
+    background-size: 55%;
+  }
   .common_sliders_prd .swiper {
     padding-top: 0px;
   }
@@ -1308,6 +1335,7 @@ footer .addr_txt img{
 }
 
 @media screen and (max-width: 991px) {
+
   .kdc_clarion_cuntr {
     gap: 20px;
   }
@@ -1354,7 +1382,7 @@ footer .addr_txt img{
     content: '';
     left: 0px;
     top: 0px;
-    background-color: #000;
+    /* background-color: #000; */
     width: 100%;
     height: 100%;
     opacity: 0.5;
@@ -1466,10 +1494,19 @@ h2 br{
 #home_slider .carousel-indicators{
   bottom: -50px;
 }
+.international_Expertise {
+  background-image: url(/assets/img/international-expertise-bnr-mbl.webp);
+  padding-bottom: 350px;
+}
 }
 
 @media screen and (max-width: 768px){
- 
+
+ .nav_menu_btn {
+    position: absolute;
+    top: 50px;
+ }
+
   .clarion_cuntr, .kdc_cuntr{
     display: flex;
     flex-wrap: wrap;
@@ -1591,7 +1628,7 @@ h2 br{
   }
   .main_logo{
     width: 75%;
-    max-width: 250px;
+    max-width: 190px;
   }
   .width_cstom {
     width: 100%;
@@ -1623,8 +1660,8 @@ h2 br{
     margin-bottom: 20px;
   }
   .logo_img{
-    text-align: end;
-    padding-right: 10px;
+    text-align: center;
+    /* padding-right: 10px; */
   }
 }
 

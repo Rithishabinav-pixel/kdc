@@ -76,7 +76,7 @@ export default function Header(){
 
             <div className="row align-items-center justify-content-between">
                
-               <div className="col-2 col-md-2 col-lg-3">
+               <div className="col-12 col-md-2 col-lg-3">
 
                   <div className="nav_menu_btn" onClick={() => setIsopen(true)}>
 
@@ -90,7 +90,7 @@ export default function Header(){
                   </div>
 
                </div>
-               <div className="col-7 col-md-4 col-lg-6 p-0">
+               <div className="col-12 col-md-4 col-lg-6 p-0">
                 
                    <div className="logo_img">
 

@@ -187,7 +187,7 @@ export default function About() {
 
                    Complementary Strengths. Shared Vision.
 
-                </GsapTitle>
+                </GsapTitle>   
 
                    <p className={styles.strgt_txt}>
                   
@@ -377,7 +377,7 @@ export default function About() {
 
         <div className="container">
 
-           <div className="row">
+           <div className="row justify-content-end">
 
                <div className="col-xl-12 p-0">
  
@@ -398,6 +398,15 @@ export default function About() {
                   </div>
  
                   
+               </div>
+               <div className="col-sm-12">
+
+                  <div className={styles.mbl_vm_dsgn}>
+  
+                       <Image src="/assets/img/vission-mision-bnr-nw-mb.webp" width={800} height={800} alt="" className="img_rez"/>
+
+                  </div>
+
                </div>
 
            </div>

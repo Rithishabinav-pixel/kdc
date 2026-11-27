@@ -183,7 +183,6 @@ export default function products(){
     return (
 
         <> 
-        
      
          <section className={styles.prdt_hro}>
 
@@ -259,7 +258,7 @@ export default function products(){
 
              </GsapTitle>
 
-                          <h4>World-Class Formulation Expertise. Tailored to Your Market.</h4>
+                          <h4 className={styles.sub_cnt_titl} data-aos="fade-up">World-Class Formulation Expertise.<br /> Tailored to Your Market.</h4>
 
                             <p data-aos="fade-up">
                             Explore new possibilities in skincare and haircare through kdc/one's global R&D expertise, extensive formulation library and deep understanding of evolving beauty trends.<br /> <br />
@@ -328,63 +327,427 @@ Combining international innovation with Clarion's Indian market insights, we bri
 
                   </GsapTitle>
 
-                  <div className={styles.sub_cnt}>
+                  {/* <div className={styles.sub_cnt}>
 
                     <h3 className="text-center">Prestigious Skincare Formulations</h3>
 
                     <p className="text-center width_cstom_gl">Discover a diverse range of skincare formulation possibilities designed to address evolving consumer preferences, skin concerns and product experiences.</p>
 
 
-                  </div>
+                  </div> */}
 
                 </div>
 
               </div>
 
             </div>
-
-           
- 
-            <div className="product_slider skinCare" data-aos="fade-up">
-              
-            <Capabilities CapData={Skincare} />
-
-            </div>  
-
-          </section>
-
-          <section className="product_categories light_gray">
 
             <div className="container">
+    
+                <div className="row justify-content-center">
 
-              <div className="row justify-content-center">
+                    <div className="col-sm-12 col-md-12 col-xl-11 col-xxl-10 p-0">
 
-                <div className="col-sm-12 col-md-12 col-lg-8 col-xl-7 p-0">
+                         <div className={styles.formulation_dsgn} data-aos="fade-up">
 
-                  <div className={styles.sub_cnt}>
+                             <div className={styles.formulation_cnt}>
 
-                    <h3 className="text-center">Prestigious Haircare Formulations</h3>
+                                <h3>Prestigious Skincare Formulations</h3>
 
-                    <p className="text-center width_cstom_gl">Explore innovative haircare solutions combining cleansing performance, conditioning benefits, advanced ingredients and enhanced sensory experiences.</p>
+                                <p>Discover a diverse range of skincare formulation possibilities designed to address evolving consumer preferences, skin concerns and product experiences.</p>
 
+                                <div className={styles.formulation_accrd}>
 
-                  </div>
+                                   <div className="accordion" id="SkinCare">
+
+                                        {/* Accordion 1 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+                                            
+                                            <button className={`accordion-button ${styles.accrd_btn}`} onMouseEnter={(e) => e.currentTarget.click()} type="button" data-bs-toggle="collapse" data-bs-target="#SkinCareOne" aria-expanded="true" aria-controls="SkinCareOne">
+                                             
+                                              Cleansers & Face Washes
+                                            
+                                            </button>
+                                         
+                                          </h2>
+
+                                          <div id="SkinCareOne" className="accordion-collapse collapse" data-bs-parent="#SkinCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                             Gentle and effective cleansing solutions across gels, creams, foams and specialised formats.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 2 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} onMouseEnter={(e) => e.currentTarget.click()} type="button" data-bs-toggle="collapse" data-bs-target="#SkinCareTwo" aria-expanded="false" aria-controls="SkinCareTwo">
+                                             
+                                              Moisturisers & Hydration
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="SkinCareTwo"className="accordion-collapse collapse" data-bs-parent="#SkinCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Lightweight gels, nourishing creams and advanced hydration formulations.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 3 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} onMouseEnter={(e) => e.currentTarget.click()} type="button" data-bs-toggle="collapse" data-bs-target="#SkinCareThree" aria-expanded="false" aria-controls="SkinCareThree">
+                                             
+                                            Serums & Targeted Treatments
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="SkinCareThree"className="accordion-collapse collapse" data-bs-parent="#SkinCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Innovative formulations addressing hydration, radiance, skin barrier support and visible signs of ageing.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 4 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} onMouseEnter={(e) => e.currentTarget.click()} type="button" data-bs-toggle="collapse" data-bs-target="#SkinCareFour" aria-expanded="false" aria-controls="SkinCareFour">
+                                             
+                                              Sun Care
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="SkinCareFour"className="accordion-collapse collapse" data-bs-parent="#SkinCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Sun protection concepts combining performance, comfortable textures and suitability for different climates.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 5 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} type="button" onMouseEnter={(e) => e.currentTarget.click()} data-bs-toggle="collapse" data-bs-target="#SkinCareFive" aria-expanded="false" aria-controls="SkinCareFive">
+                                             
+                                            Body Care
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="SkinCareFive"className="accordion-collapse collapse" data-bs-parent="#SkinCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Lotions, creams and specialised body care solutions balancing functionality and sensorial appeal.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 6 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} type="button" data-bs-toggle="collapse" onMouseEnter={(e) => e.currentTarget.click()} data-bs-target="#SkinCareSix" aria-expanded="false" aria-controls="SkinCareSix">
+                                             
+                                            Premium & Specialised Skincare
+                                           
+                                            </button>
+ 
+                                          </h2>
+
+                                          <div id="SkinCareSix"className="accordion-collapse collapse" data-bs-parent="#SkinCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Differentiated textures, advanced ingredient technologies and emerging global skincare innovations.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                              
+
+                                    </div>
+
+                                </div>
+                             
+                             </div>
+                             <div className={styles.formulation_img}>
+
+                                <Image src="/assets/img/skincare_formula_img.webp" width={888} height={1000} alt="Prestigious Skincare Formulations" className="img_rez" />
+
+                             </div>
+
+                         </div>
+
+                         <div className={`${styles.formulation_dsgn} ${styles.hairCareDes}`} data-aos="fade-up">
+
+                             <div className={styles.formulation_cnt}>
+
+                                <h3>Prestigious Haircare Formulations</h3>
+
+                                <p>Explore innovative haircare solutions combining cleansing performance, conditioning benefits, advanced ingredients and enhanced sensory experiences.</p>
+
+                                <div className={styles.formulation_accrd}>
+
+                                   <div className="accordion" id="HairCare">
+
+                                        {/* Accordion 1 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+                                            
+                                            <button className={`accordion-button ${styles.accrd_btn}`} onMouseEnter={(e) => {e.currentTarget.click()}} type="button" data-bs-toggle="collapse" data-bs-target="#HairCareOne" aria-expanded="true" aria-controls="HairCareOne">
+                                             
+                                            Shampoos & Cleansers
+                                            
+                                            </button>
+                                         
+                                          </h2>
+
+                                          <div id="HairCareOne" className="accordion-collapse collapse" data-bs-parent="#HairCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Formulations spanning everyday cleansing, scalp care, moisturising and specialised haircare needs.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 2 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} onMouseEnter={(e) => e.currentTarget.click()} type="button" data-bs-toggle="collapse" data-bs-target="#HairCareTwo" aria-expanded="false" aria-controls="HairCareTwo">
+                                             
+                                            Conditioners & Hair Masks
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="HairCareTwo"className="accordion-collapse collapse" data-bs-parent="#HairCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Solutions designed for nourishment, smoothness, manageability and hair repair.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 3 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} type="button" onMouseEnter={(e) => e.currentTarget.click()} data-bs-toggle="collapse" data-bs-target="#HairCareThree" aria-expanded="false" aria-controls="HairCareThree">
+                                             
+                                            Hair Serums & Leave-in Treatments
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="HairCareThree"className="accordion-collapse collapse" data-bs-parent="#HairCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Lightweight formulations focused on frizz control, shine, protection and improved hair feel.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 4 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} type="button" onMouseEnter={(e) => {e.currentTarget.click()}} data-bs-toggle="collapse" data-bs-target="#HairCareFour" aria-expanded="false" aria-controls="HairCareFour">
+                                             
+                                            Scalp Care & Targeted Solutions
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="HairCareFour"className="accordion-collapse collapse" data-bs-parent="#HairCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Innovative concepts addressing scalp hydration, comfort and evolving scalp care needs.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 5 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} type="button" onMouseEnter ={(e) => e.currentTarget.click()} data-bs-toggle="collapse" data-bs-target="#HairCareFive" aria-expanded="false" aria-controls="HairCareFive">
+                                             
+                                            Hair Oils & Nourishing Treatments
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="HairCareFive"className="accordion-collapse collapse" data-bs-parent="#HairCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Traditional and contemporary formulations combining conditioning benefits with modern sensory preferences.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                                        {/* Accordion 6 */}
+                                        <div className={`accordion-item ${styles.accrd_itms}`}>
+
+                                          <h2 className={`accordion-header ${styles.accrd_hdr}`}>
+
+                                            <button className={`accordion-button ${styles.accrd_btn}`} type="button" onMouseEnter ={(e) => e.currentTarget.click()} data-bs-toggle="collapse" data-bs-target="#HairCareSix" aria-expanded="false" aria-controls="HairCareSix">
+                                             
+                                            Premium & Specialised Haircare
+                                           
+                                            </button>
+
+                                          </h2>
+
+                                          <div id="HairCareSix"className="accordion-collapse collapse" data-bs-parent="#HairCare">
+
+                                            <div className={`accordion-body ${styles.accrd_bdy}`}>
+
+                                            Advanced formulation concepts for differentiated haircare experiences and emerging consumer trends.
+
+                                            </div>
+
+                                          </div>
+
+                                        </div>
+
+                              
+
+                                    </div>
+
+                                </div>
+                             
+                             </div>
+                             <div className={styles.formulation_img}>
+
+                                <Image src="/assets/img/haircare_formula_img.webp" width={888} height={1000} alt="Prestigious Skincare Formulations" className="img_rez" />
+
+                             </div>
+
+                         </div>
+
+                    </div>
 
                 </div>
 
-              </div>
-
             </div>
-
-            <div className="product_slider hairCare"  data-aos="fade-up">
-              
-            <Capabilities CapData={Haircare} />
-
-            </div>  
 
           </section>
 
-          <section className={`common_spc ${styles.cmn_section}`}>
+          <section className={`common_spc d-flex align-items-center ${styles.prd_cta_dsgn}`}>
+   
+              <div className="container">
+
+                  <div className="row justify-content-end">
+
+                    <div className="col-md-12 col-xl-5">
+
+                      <div className={styles.prd_dsgn_cnt} data-aos="fade-left">
+
+                        <h2 className="wht_cmmn_tit">Innovation That Reflects Your Brand.</h2>
+                        
+                         <p className="wht_txt">
+                          Whether exploring an established formulation, adapting a global concept or developing a distinctive product proposition, our combined expertise provides a strong foundation for beauty innovation.<br /><br />
+                          Our focus is on formulation possibilities that bring together product performance, appealing textures, consumer convenience and market relevance.</p>
+
+                      </div>
+
+                    </div> 
+
+                    <div className="col-sm-12 p-0">
+
+                      <div className={styles.prd_dsgn_mb_img} data-aos="fade-up">
+
+                        <Image src="/assets/img/prd_cta-bnr-mb.webp" width={1710} height={1000} alt="" className="img_rez" />
+
+                      </div>
+                      
+                    </div>  
+
+                  </div>
+
+              </div>
+
+          </section>
+
+        
+          {/* <section className={`common_spc ${styles.cmn_section}`}>
 
           <div className="container p-0">
 
@@ -420,13 +783,13 @@ Our focus is on formulation possibilities that bring together product performanc
 
           </div>
 
-          </section>
+          </section> */}
 
-          <section className={styles.cta_crd} data-aos="zoom-in">
+          <section className={`common_spc pb-0 ${styles.cta_crd}`} data-aos="zoom-in">
 
-            <div className="container">
+            <div className="container p-0">
 
-               <div className="row justify-content-center">
+               <div className="row justify-content-center align-items-center">
   
                   <div className="col-xl-9">
 
@@ -655,3 +1018,5 @@ Our focus is on formulation possibilities that bring together product performanc
     )
 
 }
+
+

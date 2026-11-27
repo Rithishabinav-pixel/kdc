@@ -177,14 +177,14 @@ h1.clr_wht, .clr_wht{
 }
 .vision_mission {
     background-image: url(/assets/img/vission-mision-bnr-nw.webp);
-    background-position: bottom right;
+    background-position: bottom left;
     background-repeat: no-repeat;
-    background-size: auto;
+    background-size: cover;
 }
 .top_vs_spc {
-    padding-top: 330px;
+    padding-top: 230px;
 }
-.camet_mbl_vw {
+.camet_mbl_vw, .mbl_vm_dsgn {
     display: none;
 }
  
@@ -214,6 +214,9 @@ h1.clr_wht, .clr_wht{
         font-size: 48px;
         line-height: 56px;
       }
+      .top_vs_spc {
+        padding-top: 100px;
+    }
 }
 
 @media screen and (max-width: 1500px){
@@ -239,6 +242,9 @@ h1.clr_wht, .clr_wht{
 }
 
 @media screen and (max-width: 1199px){
+    .top_vs_spc {
+        padding-top: 50px;
+    }
     .spc_tp_th{
         padding-top: 60px;
     }
@@ -260,13 +266,24 @@ h1.clr_wht, .clr_wht{
         height: 400px;
     }
     .vision_mission {
-        background-image: url(/assets/img/vission-mision-bnr-nw-mb.webp);
+        background-image: none;
+        background-color: #f9ebe2;
+    }
+    .mbl_vm_dsgn{
+        display: block;
+        text-align: center;
+    }
+    .mbl_vm_dsgn img{
+        width: 60%;
     }
     
 }
 
 
 @media screen and (max-width: 991px) {
+    .mbl_vm_dsgn img{
+        width: 100%;
+    }
     .come_crd { 
         margin-bottom: 35px;
     }
@@ -289,11 +306,9 @@ h1.clr_wht, .clr_wht{
         line-height: 38px;
     }
     .vision_mission { 
-        background-position: 100% 60%;
+        background-position: 100% 60%; 
     }
-    .top_vs_spc {
-        padding-top: 220px;
-    }
+    
     .cametgthr { 
         background-repeat: repeat;
         background-size: cover;

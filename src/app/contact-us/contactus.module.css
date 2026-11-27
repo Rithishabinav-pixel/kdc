@@ -40,6 +40,12 @@
    gap: 20px;
 }
 
+@media screen and (min-width: 2200px) {
+    .addr_txt a, .addr_txt p {
+       font-size: 20px !important;
+       line-height: 28px !important;
+      }
+    }
 
 
 @media screen and (max-width: 1200px) {

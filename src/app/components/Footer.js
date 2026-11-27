@@ -149,7 +149,7 @@ export default function Footer(){
  
                         <div className="ftr_logo text-center">
 
-                          <Image src="/assets/img/ftr-logo.svg" alt="logo" width={379} height={105}/>
+                          <Image src="/assets/img/main_logo.svg" alt="logo" width={379} height={105}/>
 
                         </div>
 
@@ -180,15 +180,15 @@ export default function Footer(){
                         </ul>
                         
                     </div>
-                    <div className="col-lg-4 col-xl-4">  
+                    {/* <div className="col-lg-4 col-xl-4">  
 
-                         {/* <ul className="ftr_links trm_con social_link">
+                         <ul className="ftr_links trm_con social_link">
                             <li><Link href="" >Terms of Service </Link></li>
                             <li><Link href="" >Privacy Policy</Link></li>
 
-                        </ul> */}
+                        </ul>
                         
-                    </div>
+                    </div> */}
 
                 </div>
 
