@@ -43,7 +43,7 @@ export default function GsapTitle({ children, className = "" }) {
     
         })
 
-        ScrollTrigger.refresh();
+        ScrollTrigger.refresh(true);
     
         return () => mm.revert();
         

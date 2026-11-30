@@ -39,6 +39,12 @@ export default function Header(){
 
        })
 
+       if(pathname === "/infrastructure"){
+        
+         
+        
+       }
+
    }, [])
 
   
@@ -48,7 +54,7 @@ export default function Header(){
 
       <>
     
-       <header className={tranparentNav.includes(pathname)?"transparent":""}>
+       <header className={`${tranparentNav.includes(pathname)?"transparent":""} ${pathname === "/infrastructure"?"infra-header":""}`}>
 
          {/* <div className="marquee_ln">
 

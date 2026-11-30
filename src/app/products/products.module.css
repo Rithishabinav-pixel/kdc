@@ -143,7 +143,8 @@ h2.pac_for_txt {
 }
 .hairCareDes {
     background-image: url(/assets/img/haircare_formula_img.webp);
-    margin-top: 50px;
+    /* position: relative;
+    top: 20px; */
 }
 .formulation_cnt h3{
     font-size: 40px;
@@ -153,7 +154,7 @@ h2.pac_for_txt {
 .formulation_img, .formulation_cnt{
     width: 50%;
 }
-.formulation_accrd .accrd_itms{  
+.formulation_accrd .accrd_itms, .formulation_accrd .accordion-item{  
    border-radius: 0 !important;
    border-top: 0px;
    border-right: 0px;
@@ -162,6 +163,7 @@ h2.pac_for_txt {
    margin-bottom: 20px;
    background-color: transparent;
 }
+
 .accrd_btn, .accrd_bdy {
     padding: 5px 0px 5px 0px;
 }
@@ -203,6 +205,8 @@ h2.pac_for_txt {
 .prd_dsgn_mb_img {
     display: none;
 }
+
+
 
 @media screen and (min-width: 2200px) {
     .accrd_btn, .accrd_bdy  {
@@ -304,6 +308,9 @@ h2.pac_for_txt {
 }
 
 @media screen and (max-width: 1199px){
+    .hairCareDes {
+      margin-top: 50px;
+    }
     .prd_cta_dsgn {
         min-height: inherit;
     }

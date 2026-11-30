@@ -8,6 +8,7 @@ import CommonSwiper from "./components/CommonSwiper";
 import PackageSwiper from "./components/PackageSwiper";
 import Capabilities from "./components/Capabilities";
 import GsapTitle from "./components/GsapTitle";
+import GsapTitleOne from "./components/GsapTitleOne";
 import { useEffect, useRef } from "react";
 
 
@@ -23,54 +24,51 @@ const ProductSlides = [
     title: "Haircare",
     img: "/assets/img/hair_care_img.webp", 
    },
- 
   
 ]
-
-
 
 const capabilitiesData = [
   {
     id: 1,
-    title: "Formulation Innovation",
-    description: "Formulation expertise and research capabilities support the development of premium skincare and haircare products shaped around evolving brand needs and consumer expectations.",
-    img: "/assets/img/formulation-img.webp",
-  },
-  {
-    id: 2,
-    title: "Product Development & Manufacturing",
-    description: "Global R&D capabilities supported by an expansive formula library across skincare/haircare, global innovation expertise and established local manufacturing footprint helps beauty and personal care brands create relevant solutions.",
-    img: "/assets/img/product-development-img.webp",
-  },
-  {
-    id: 3,
     title: "Injection Moulding",
     description: "Precision-engineered packaging components designed to meet the functional and aesthetic requirements of beauty and personal care products.",
     img: "/assets/img/injection-moduling-img.webp",
   },
   {
-    id: 4,
+    id: 2,
     title: "Metallisation", 
     description: "Premium metallic finishes that enhance packaging appeal, adding depth, visual distinction and a refined look to beauty products.",
     img: "/assets/img/metallisation-img.webp",
   },
   {
-    id: 5,
+    id: 3,
     title: "Screen Printing",
     description: "Packaging decoration that brings brand identities to life through clear graphics, precise detailing and consistent visual presentation.",
     img: "/assets/img/screen-printing-img.webp",
   },
   {
-    id: 6,
+    id: 4,
     title: "Hot Foil Stamping",
     description: "Distinctive foil accents that add a premium finish to cosmetic packaging, enhancing visual appeal through refined metallic detailing.",
     img: "/assets/img/hot-foli-img.webp",
   },
   {
-      id: 7,
+      id: 5,
       title: "Packaging Design and Engineering",
       description: "Global design expertise and engineering knowledge come together to develop packaging that balances aesthetics, functionality and manufacturing requirements.",
       img: "/assets/img/packing-design-img.webp",
+  },
+  {
+    id: 6,
+    title: "Formulation Innovation",
+    description: "Formulation expertise and research capabilities support the development of premium skincare and haircare products shaped around evolving brand needs and consumer expectations.",
+    img: "/assets/img/formulation-img.webp",
+  },
+  {
+    id: 7,
+    title: "Product Development & Manufacturing",
+    description: "Global R&D capabilities supported by an expansive formula library across skincare/haircare, global innovation expertise and established local manufacturing footprint helps beauty and personal care brands create relevant solutions.",
+    img: "/assets/img/product-development-img.webp",
   },
   
 ]
@@ -121,13 +119,13 @@ export default function Home() {
 
     <section className="slider_section">
  
-      <div className="container">
+      <div className="container p-0">
 
         <div className="row justify-content-between align-items-center">
 
-           <div className="col-sm-12 col-lg-6 col-xl-6 col-xxl-5">
+           <div className="col-sm-12 col-lg-12 col-xl-12 col-xxl-12">
   
-                <div id="home_slider"  ref={sliderRef} className="carousel slide">
+                <div id="home_slider" ref={sliderRef} className="carousel slide carousel-fade" data-bs-interval="3000">
 
                   {/* Indicators */}
  
@@ -147,31 +145,124 @@ export default function Home() {
 
                     <div className="carousel-item active">
 
-                       <h2 className="slider_caption">Beauty Innovation, Brought Closer to India.</h2>
+                      <div className="container">
 
-                       <p>From sophisticated formulations to precision engineered cosmetics packaging, we help beauty brands create market-ready products for Indian and global markets. </p>
+                         <div className="row g-2 align-items-center">
 
-                       <Link href="/about" className="common_btn"> <span>Know More</span> <Image src="/assets/img/right_arrow_icn.svg" alt="Arrow" width={24} height={24}/></Link>
+                             <div className="col-xl-5">
+
+                                 <div className="slider_content">
+
+                                  <h2 className="slider_caption">Beauty Innovation, Brought Closer to India.</h2>
+
+                                  <p>From sophisticated formulations to precision engineered cosmetics packaging, we help beauty brands create market-ready products for Indian and global markets. </p>
+
+                                  <Link href="/about" className="common_btn"> <span>Know More</span> <Image src="/assets/img/right_arrow_icn.svg" alt="Arrow" width={24} height={24}/></Link>
+
+
+                                 </div>
+
+                             </div>
+
+                            <div className="col-xl-7">
+
+                              <div className="slider_img_one">
+
+                                    <Image src="/assets/img/hero-bnr-img.webp" width={815} height={850} alt="" className="img_rez" />
+
+                              </div>
+
+                            </div>
+
+                         </div>
+
+                      </div>
 
                     </div>
 
                     <div className="carousel-item">
+                        
+                        <div className="container">
 
-                         <h2 className="slider_caption">Thoughtfully Crafted Solutions For Beauty.</h2>
+                        <div className="row g-2 align-items-center">
+
+                            <div className="col-xl-5">
+
+                                <div className="slider_content">
+
+                                <h2 className="slider_caption">Thoughtfully Crafted Solutions For Beauty.</h2>
+
+                                <p>At kdc/one Clarion Beauty, every small detail shapes the final product. We bring formulation science, world-class filling lines and packaging design and manufacturing expertise to create beauty solutions with purpose. </p>
+
+                                <Link href="/products" className="common_btn"> <span>Know More</span> <Image src="/assets/img/right_arrow_icn.svg" alt="Arrow" width={24} height={24}/></Link>
+
+
+                                </div>
+
+                            </div>
+
+                          <div className="col-xl-7">
+
+                            <div className="slider_img_one">
+
+                                  <Image src="/assets/img/hero-bnr-img.webp" width={815} height={850} alt="" className="img_rez" />
+
+                            </div>
+
+                          </div>
+
+                        </div>
+
+                        </div>
+
+                         {/* <h2 className="slider_caption">Thoughtfully Crafted Solutions For Beauty.</h2>
 
                          <p>At kdc/one Clarion Beauty, every small detail shapes the final product. We bring formulation science, world-class filling lines and packaging design and manufacturing expertise to create beauty solutions with purpose. </p>
 
-                         <Link href="/products" className="common_btn"> <span>Know More</span> <Image src="/assets/img/right_arrow_icn.svg" alt="Arrow" width={24} height={24}/></Link>
+                         <Link href="/products" className="common_btn"> <span>Know More</span> <Image src="/assets/img/right_arrow_icn.svg" alt="Arrow" width={24} height={24}/></Link> */}
 
                     </div>
 
                     <div className="carousel-item">
 
-                          <h2 className="slider_caption">Where <br />Vision Meets Refined Craftsmanship. </h2>
+                        <div className="container">
+
+                        <div className="row g-2 align-items-center">
+
+                            <div className="col-xl-5">
+
+                                <div className="slider_content">
+
+                                <h2 className="slider_caption">Where <br />Vision Meets Refined Craftsmanship. </h2>
+
+                                <p>We bring advanced formulation expertise, refined packaging design and manufacturing capabilities to help beauty brands create distinctive, market relevant products.</p>
+
+                                <Link href="/infrastructure" className="common_btn"> <span>Know More</span> <Image src="/assets/img/right_arrow_icn.svg" alt="Arrow" width={24} height={24}/></Link>
+
+
+                                </div>
+
+                            </div>
+
+                          <div className="col-xl-7">
+
+                            <div className="slider_img_one">
+
+                                  <Image src="/assets/img/hero-bnr-img.webp" width={815} height={850} alt="" className="img_rez" />
+
+                            </div>
+
+                          </div>
+
+                        </div>
+
+                        </div>
+
+                          {/* <h2 className="slider_caption">Where <br />Vision Meets Refined Craftsmanship. </h2>
 
                            <p>We bring advanced formulation expertise, refined packaging design and manufacturing capabilities to help beauty brands create distinctive, market relevant products.</p>
  
-                           <Link href="/infrastructure" className="common_btn"> <span>Know More</span> <Image src="/assets/img/right_arrow_icn.svg" alt="Arrow" width={24} height={24}/></Link>
+                           <Link href="/infrastructure" className="common_btn"> <span>Know More</span> <Image src="/assets/img/right_arrow_icn.svg" alt="Arrow" width={24} height={24}/></Link> */}
 
                     </div>
 
@@ -193,7 +284,7 @@ export default function Home() {
 
            </div>
 
-           <div className="col-sm-12 col-lg-6 col-xl-6 col-xxl-5">
+           {/* <div className="col-sm-12 col-lg-6 col-xl-6 col-xxl-5">
   
                 <div className="slider_bnr">
 
@@ -201,7 +292,7 @@ export default function Home() {
 
                 </div>
 
-           </div>
+           </div> */}
 
         </div>
 
@@ -249,11 +340,24 @@ export default function Home() {
 
                <div className="col-lg-3">
 
-                  <div className="cmmn_cnt mrg_tp_spc_one rltv" data-aos="fade-up"  data-aos-delay="100">
+                  <div className="cmmn_cnt mrg_tp_spc_one rltv">
 
-                     <Image src="/assets/img/arrow-one.svg" className="arrw_one" alt="Arrow" width={270} height={30}/>
+                  
+
+                     <div className="arrw_one">
+
+                     {/* <Image src="/assets/img/arrow-one.svg" className="arrw_one" alt="Arrow" width={270} height={30}/> */}
+
+                     <svg width="270" height="28" viewBox="0 0 289 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                         <circle cx="18" className="crc_one" cy="18" r="12" fill="#fff"/>
+                         <circle cx="18" className="crc_two" cy="18" r="17.5" stroke="#fff"/>
+                         <path id="myPath" className="drawLoop" d="M36 18H39.4444M284 18H280.555M46.3333 18H53.2222M60.1111 18H67M73.8889 18H80.7778M87.6667 18H94.5556M101.444 18H108.333M115.222 18H122.111M129 18H135.889M142.778 18H149.667M156.556 18H163.444M170.333 18H177.222M184.111 18H191M197.889 18H204.778M211.667 18H218.555M225.444 18H232.333M239.222 18H246.111M253 18H259.889M266.778 18H273.667" stroke="#fff"/>
+                         <circle cx="284" className="crc_three" cy="18" r="5" fill="#fff"/>
+                      </svg>
+
+                     </div>
                         
-                      <p>kdc/one brings global formulation, innovation and packaging design expertise to help brands develop distinctive beauty and personal care products. Its technical expertise supports product development and premium packaging solutions. </p>
+                      <p data-aos="fade-up"  data-aos-delay="2200">kdc/one brings global formulation, innovation and packaging design expertise to help brands develop distinctive beauty and personal care products. Its technical expertise supports product development and premium packaging solutions. </p>
 
                   </div>
                   
@@ -261,11 +365,24 @@ export default function Home() {
 
                <div className="col-lg-3">
 
-                   <div className="cmmn_cnt mrg_tp_spc_two rltv" data-aos="fade-left"  data-aos-delay="200">
+                   <div className="cmmn_cnt mrg_tp_spc_two rltv">
 
-                   <Image src="/assets/img/arrow-one.svg" className="arrw_two" alt="Arrow" width={270} height={30}/>
+                     <div className="arrw_two">
+
+                      <svg width="289" height="36" viewBox="0 0 289 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                         <circle cx="18" className="crc_one" cy="18" r="12" fill="#fff"/>
+                         <circle cx="18" className="crc_two" cy="18" r="17.5" stroke="#fff"/>
+                         <path id="myPath" className="drawLoop" d="M36 18H39.4444M284 18H280.555M46.3333 18H53.2222M60.1111 18H67M73.8889 18H80.7778M87.6667 18H94.5556M101.444 18H108.333M115.222 18H122.111M129 18H135.889M142.778 18H149.667M156.556 18H163.444M170.333 18H177.222M184.111 18H191M197.889 18H204.778M211.667 18H218.555M225.444 18H232.333M239.222 18H246.111M253 18H259.889M266.778 18H273.667" stroke="#fff"/>
+                         <circle cx="284" className="crc_three" cy="18" r="5" fill="#fff"/>
+                      </svg>
+
+                     </div>
+
+                     
+
+                     {/* <Image src="/assets/img/arrow-one.svg"  alt="Arrow" width={270} height={30}/> */}
                         
-                      <p>Clarion brings knowledge of the Indian market and manufacturing experience, supporting Beauty and Personal Care brands with locally relevant solutions. Together, these strengths address evolving consumer needs and market opportunities.</p>
+                      <p data-aos="fade-left"  data-aos-delay="2200">Clarion brings knowledge of the Indian market and manufacturing experience, supporting Beauty and Personal Care brands with locally relevant solutions. Together, these strengths address evolving consumer needs and market opportunities.</p>
 
                   </div>
 
@@ -594,13 +711,13 @@ This partnership bridges global innovation with local market needs, enabling the
 
           <div className="col-sm-12 col-md-12 col-lg-8 col-xl-7 p-0">
 
-            <div  >
+            <div>
               
-            <GsapTitle className="text-center blk_cmmn_tit" >
+            <GsapTitleOne className="text-center blk_cmmn_tit" >
   
   Capabilities That Bring Beauty Packaging to Life. 
 
-</GsapTitle>
+</GsapTitleOne>
             </div>
 
            

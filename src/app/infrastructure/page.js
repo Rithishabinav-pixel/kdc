@@ -155,7 +155,7 @@ export default function infrastructure() {
 
                         <div className={styles.mnft_img} data-aos="fade-right">
 
-                            <Image src="/assets/img/mnft-img.webp" alt="" width={747} height={498} />
+                            <Image src="/assets/img/new-era-img.webp" alt="" width={747} height={498} />
 
                         </div>
 

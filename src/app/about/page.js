@@ -387,7 +387,7 @@ export default function About() {
 
                </div>
 
-               <div className="col-xl-6 p-0">
+               <div className="col-xl-6 col-xxl-7 p-0">
 
                   <div className={styles.top_vs_spc}>
 
