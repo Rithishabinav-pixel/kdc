@@ -946,7 +946,6 @@ footer .social_link li img{
   border-radius: 100px;
   border: 1px solid #0000B0;
   transition: all .2s;
-  /* display: none; */
 }
 #home_slider .carousel-indicators button.active{
   width: 30px;
@@ -1012,11 +1011,7 @@ footer .social_link li img{
 .cunt_crf_kd {
   margin-bottom: 40px;
 }
-/* .clarion_cuntr, .kdc_cuntr {
-  width: 50%;
-  justify-content: center;
-  gap: 10px;
-} */
+
 .kdc_clarion_cuntr {
   position: relative;
 }
