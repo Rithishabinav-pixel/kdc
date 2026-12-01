@@ -49,7 +49,7 @@ export default function Capabilities({CapData}) {
           2100: {
             slidesPerView: 4,
           },
-          3600: {
+          2800: {
             slidesPerView: 5,
           },
         }}

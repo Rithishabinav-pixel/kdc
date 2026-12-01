@@ -114,14 +114,20 @@ body a {
   margin: 0px 20px;
 }
 
-.slider_img_one{
+.slider_img_one, .slider_img_two, .slider_img_three {
   background-image: url(/assets/img/hero-bnr-img.webp);
   background-position: 85% 100%;
   background-repeat: no-repeat;
   background-size: contain;
   height: 100vh;
 }
-.slider_img_one img{ 
+.slider_img_two{
+  background-image: url(/assets/img/hero-bnr-img-2.webp);
+}
+.slider_img_three {
+  background-image: url(/assets/img/hero-bnr-img-3.webp);
+}
+.slider_img_one img, .slider_img_two img, .slider_img_three img{ 
   display: none;
 }
 
@@ -1384,10 +1390,10 @@ footer .addr_txt img{
 }
 
 @media screen and (max-width: 1199px){
-  .slider_img_one img{ 
+  .slider_img_one img, .slider_img_two img, .slider_img_three img{ 
     display: block;
   }
-  .slider_img_one {
+  .slider_img_one, .slider_img_two, .slider_img_three {
     background-image: none;
     height: auto;
   }
@@ -1509,6 +1515,9 @@ footer .addr_txt img{
 
 @media screen and (max-width: 991px) {
 
+  .arrw_two ~ p {
+    margin-left: 0px;
+  }
   .kdc_clarion_cuntr {
     gap: 20px;
   }
@@ -1674,6 +1683,9 @@ h2 br{
 }
 
 @media screen and (max-width: 768px){
+  .cpb_crd p {
+    min-height: 60px;
+}
   .package_sliders .swiper-horizontal .swiper-button-prev {
     left: 33%;
   }
@@ -1681,7 +1693,7 @@ h2 br{
     width: 100%;
   }
   .cpb_crd h3 {
-    min-height: 55px;
+    min-height: 50px;
   }
   
   #home_slider .carousel-indicators{
@@ -1864,10 +1876,10 @@ h2 br{
 
 @media screen and (max-width: 527px){
   .cpb_crd h3 {
-    min-height: 40px;
+    min-height: 60px;
   }
   .cpb_crd p {
-    min-height: 95px;
+    min-height: 130px;
    }
   header .common_btn{
     width: fit-content;
