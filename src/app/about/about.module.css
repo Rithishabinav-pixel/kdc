@@ -83,7 +83,7 @@ h1.clr_wht, .clr_wht{
     display: flex;
     flex-wrap: wrap;
     gap: 30px;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
 }
 .come_crd img {
     transition: all .3s;

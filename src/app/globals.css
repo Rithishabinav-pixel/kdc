@@ -824,6 +824,8 @@ footer .social_link li img{
   width: 100%;
   height: auto;
   transition: all .3s;
+  height: 522px;
+  object-fit: cover;
 }
 .cpb_crd:hover img{
   transform: scale(1.05);
@@ -1224,6 +1226,14 @@ footer .addr_txt img{
   min-height: 0;
   overflow: hidden;
 }
+.arrw_two ~ p{
+  margin-left: 15px;
+}
+
+
+
+
+
 
 @media (prefers-color-scheme: dark) {
   html {
@@ -1257,6 +1267,13 @@ footer .addr_txt img{
 }
 }
 
+/* @media screen and (max-width: 1750px) {
+  h2.slider_caption, h1.bnr_titl{
+    font-size: 80px;
+    line-height: 88px;
+  }
+} */
+
 @media screen and (max-width: 1600px){
   div.container {
     max-width: 100%;
@@ -1269,6 +1286,23 @@ footer .addr_txt img{
   .slider_section {
     background-size: 48%;
     background-position: 100% 100%;
+  }
+  .international_Expertise .container .row .mrg_tp_spc_one {
+    margin-top: 500px;
+  }
+  .lft_cnt .line_img {
+    position: relative;
+    left: 60px;
+    bottom: 10px;
+  }
+  .mdl_cnt .line_img {
+     position: relative;
+     left: 25px;
+     bottom: -30px;
+  }
+  .mdl_cnt p {
+    margin: 20px 0px 0px 35px;
+    padding-bottom: 0px !important;
   }
 }
 
@@ -1322,6 +1356,9 @@ footer .addr_txt img{
   .mdl_cnt {
     top: 70px;
     left: 130px;
+  }
+  #home_slider .carousel-indicators {
+    margin-left: 1.5%;
   }
 }
 
@@ -1451,7 +1488,10 @@ footer .addr_txt img{
     display: none !important;
   }
   .packing_slider_cnt {
-     width: 95%;
+     width: 40%;
+  }
+  .packing_slider_cnt p{
+    margin-bottom: 0px;
   }
   #home_slider .carousel-indicators{
     top: 590px;
@@ -1459,6 +1499,16 @@ footer .addr_txt img{
   }
   #home_slider .carousel-indicators{
     display: block;
+  }
+  .cpb_crd .cpb_crd_cnt{ 
+    position: relative;
+    margin: 0px;
+  }
+  .cpb_crd p {
+    min-height: 160px;
+  }
+  .cpb_crd h3 {
+    min-height: 100px;
   }
 }
 
@@ -1629,10 +1679,20 @@ h2 br{
 }
 
 @media screen and (max-width: 768px){
+  .package_sliders .swiper-horizontal .swiper-button-prev {
+    left: 33%;
+  }
+  .packing_slider_cnt {
+    width: 100%;
+  }
+  .cpb_crd h3 {
+    min-height: 55px;
+  }
+  
   #home_slider .carousel-indicators{
     top: 360px;
     bottom: inherit;
-    left: 20px;
+    left: 10px;
   }
 
   .infra-header .nav_menu_btn svg line {
@@ -1716,6 +1776,7 @@ h2 br{
   .slider_section .carousel-item p {
     width: 100%;
     min-height: 120px;
+    padding-top: 10px;
   }
       .counterSection h3 {
         font-size: 46px;
@@ -1807,7 +1868,12 @@ h2 br{
 }
 
 @media screen and (max-width: 527px){
-  
+  .cpb_crd h3 {
+    min-height: 40px;
+  }
+  .cpb_crd p {
+    min-height: 95px;
+   }
   header .common_btn{
     width: fit-content;
     padding: 10px 6px;

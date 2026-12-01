@@ -35,7 +35,7 @@ export default function products(){
     { title: "Conditioners & Hair Masks", content: "Solutions designed for nourishment, smoothness, manageability and hair repair." },
     { title: "Hair Serums & Leave-in Treatments", content: "Lightweight formulations focused on frizz control, shine, protection and improved hair feel." },
     { title: "Scalp Care & Targeted Solutions", content:"Innovative concepts addressing scalp hydration, comfort and evolving scalp care needs."},
-    { title: "Hair & Nourishing Treatments", content:"Traditional and contemporary formulations combining conditioning benefits with modern sensory preferences."},
+    { title: "Hair Nourishing Treatments", content:"Traditional and contemporary formulations combining conditioning benefits with modern sensory preferences."},
     { title: "Premium & Specialised Haircare", content:"Advanced formulation concepts for differentiated haircare experiences and emerging consumer trends."}
     
   ];
@@ -332,7 +332,7 @@ Combining international innovation with Clarion's Indian market insights, we bri
                                             } ${styles.accrd_btn}`}
                                             type="button"
                                             onMouseEnter={() => setSkinActiveIndex(index)}
-                                          >
+                                            >
                                             {item.title}
                                           </button>
                                         </h2>

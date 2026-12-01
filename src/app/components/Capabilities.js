@@ -22,6 +22,7 @@ export default function Capabilities({CapData}) {
           disableOnInteraction: false,
           pauseOnMouseEnter: true,
         }}
+        autoHeight={false}
         pagination={{
           clickable: true,
         }}
@@ -38,10 +39,10 @@ export default function Capabilities({CapData}) {
             slidesPerView: 3,
           },
           1200: {
-            slidesPerView: 4,
+            slidesPerView: 3,
           },
-          1600: {
-            slidesPerView: 4,
+          1650: {
+            slidesPerView: 3,
           },
           1900: {
             slidesPerView: 4,
