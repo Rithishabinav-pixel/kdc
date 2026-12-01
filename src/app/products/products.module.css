@@ -164,8 +164,11 @@ h2.pac_for_txt {
    background-color: transparent;
 }
 
-.accrd_btn, .accrd_bdy {
-    padding: 5px 0px 5px 0px;
+.accrd_btn {
+    padding: 5px 0px 10px 0px;
+}
+.accrd_bdy {
+   padding: 0px;
 }
 .accrd_itms {
     padding: 5px 10px 5px 16px;

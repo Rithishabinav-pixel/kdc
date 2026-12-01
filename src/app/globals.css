@@ -1211,16 +1211,18 @@ footer .addr_txt img{
   opacity: 1;
 }
 .accordion-collapse {
-  transition: height 0.5s ease-in-out;
+  display: grid !important;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.5s ease;
+}
+
+.accordion-collapse.show {
+  grid-template-rows: 1fr;
 }
 
 .accordion-collapse .accordion-body {
-  opacity: 0;
-  transition: opacity 0.4s ease-in-out;
-}
-
-.accordion-collapse.show .accordion-body {
-  opacity: 1;
+  min-height: 0;
+  overflow: hidden;
 }
 
 @media (prefers-color-scheme: dark) {
