@@ -8,7 +8,6 @@ import CommonSwiper from "./components/CommonSwiper";
 import PackageSwiper from "./components/PackageSwiper";
 import Capabilities from "./components/Capabilities";
 import GsapTitle from "./components/GsapTitle";
-import GsapTitleOne from "./components/GsapTitleOne";
 import { useEffect, useRef } from "react";
 
 
@@ -713,11 +712,11 @@ This partnership bridges global innovation with local market needs, enabling the
 
             <div>
               
-            <GsapTitleOne className="text-center blk_cmmn_tit" >
+            <GsapTitle className="text-center blk_cmmn_tit" >
   
   Capabilities That Bring Beauty Packaging to Life. 
 
-</GsapTitleOne>
+</GsapTitle>
             </div>
 
            
