@@ -116,6 +116,12 @@ body a {
 .blue_marquee .marquee_inner img{
   margin: 0px 20px;
 }
+.slider_img_one img, .slider_img_two img, .slider_img_three img{ 
+  width: 98%;
+}
+.slider_img_one, .slider_img_two, .slider_img_three{ 
+  text-align: center;
+} 
 
 /* .slider_img_one, .slider_img_two, .slider_img_three {
   background-image: url(/assets/img/hero-bnr-img.webp);
@@ -672,6 +678,7 @@ footer .social_link li img{
 }
 .cpy_txt{
   margin-bottom: 0px;
+  text-align: start;
 }
 .trm_con{
   justify-content: end;
@@ -806,8 +813,8 @@ footer .social_link li img{
 }
 .cpb_crd h3{
   color: #fff;
-  font-size: 22px;
-  line-height: 30px;
+  font-size: 20px;
+  line-height: 28px;
   min-height: 35px;
 }
 .cpb_crd {
@@ -1233,7 +1240,9 @@ footer .addr_txt img{
 .arrw_two ~ p{
   margin-left: 15px;
 }
-
+.slider_content {
+  background-color: #fff;
+}
 
 
 
@@ -1291,6 +1300,9 @@ footer .addr_txt img{
  .slider_img_one, .slider_img_two, .slider_img_three{
    text-align: center;
  }
+ .slider_img_one img, .slider_img_two img, .slider_img_three img{ 
+  width: 85%;
+  }
   div.container {
     max-width: 100%;
     padding: 0px;
@@ -1701,6 +1713,12 @@ h2 br{
 }
 
 @media screen and (max-width: 768px){
+  .cpy_txt{
+    text-align: center;
+  }
+  .social_link {
+    justify-content: center;
+  }
   .cpb_crd p {
     min-height: 60px;
 }
@@ -1893,7 +1911,10 @@ h2 br{
 }
 
 @media screen and (max-width: 527px){
-  .cpb_crd h3 {
+  .cpb_crd img{
+    height: 355px;
+  }
+  .cpb_crd h3, .slider_caption {
     min-height: 60px;
   }
   .cpb_crd p {

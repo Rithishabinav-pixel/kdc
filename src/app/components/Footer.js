@@ -167,7 +167,7 @@ export default function Footer(){
 
                     <div className="col-lg-4 col-xl-5">
 
-                        <p className="cpy_txt text-start">kdc/one Clarion © 2026. All rights reserved | Designed By <Link href="https://www.pixel-studios.com/" target="_blank">Pixel Studios </Link></p>
+                        <p className="cpy_txt">kdc/one Clarion © 2026. All rights reserved | Designed By <Link href="https://www.pixel-studios.com/" target="_blank">Pixel Studios </Link></p>
 
                     </div>
                     <div className="col-lg-3 col-xl-3">
