@@ -1487,6 +1487,9 @@ footer .addr_txt img{
 }
 
 @media screen and (max-width: 1199px){
+  .form_crd {
+    margin-top: 20px;
+  }
   .global_thinking {
      background-size: 200%;
   }
@@ -1733,7 +1736,7 @@ h2 br{
   }
   
   #home_slider .carousel-indicators{
-    top: 360px;
+    top: 375px;
     bottom: inherit;
     left: 10px;
   }
@@ -1802,12 +1805,12 @@ h2 br{
   .common_btn, .wht_btn, .input_tag button {
     padding: 14px 16px;
   }
-  .nav_menu_btn p, h2.slider_caption br{
+  .nav_menu_btn p{
     display: none;
   }
   h2.slider_caption, h1.bnr_titl {
-    font-size: 40px;
-    line-height: 48px;
+    font-size: 44px;
+    line-height: 52px;
   }
   .wht_cmmn_tit, .blk_cmmn_tit {
     font-size: 46px;
@@ -1818,7 +1821,7 @@ h2 br{
   }
   .slider_section .carousel-item p {
     width: 100%;
-    min-height: 120px;
+    min-height: 130px;
     padding-top: 10px;
   }
       .counterSection h3 {
@@ -1911,6 +1914,7 @@ h2 br{
 }
 
 @media screen and (max-width: 527px){
+
   .cpb_crd img{
     height: 355px;
   }

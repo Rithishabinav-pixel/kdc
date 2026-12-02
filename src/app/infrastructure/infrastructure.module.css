@@ -134,4 +134,7 @@ h1.clr_wht, p.clr_wht {
     .str_crd{
         width: 45%;
     }
+    .infrst_hro p.clr_wht { 
+        width: 100%; 
+    }
 }

@@ -1,14 +1,10 @@
 name: Deploy KDC to VPS
 
-‘on’:
+on:
   push:
     branches:
       - master
   workflow_dispatch:
-
-concurrency:
-  group: kdc-production
-  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -23,5 +19,4 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
           port: 22
-          script: |
-            /usr/local/bin/deploy-kdc
+          script: /usr/local/bin/deploy-kdc
