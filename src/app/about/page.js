@@ -247,6 +247,48 @@ export default function About() {
 
       </section>
 
+      <section className={`common_spc ${styles.vision_mission}`}>
+
+        <div className="container">
+
+          <div className="row justify-content-end">
+
+              <div className="col-xl-12 p-0">
+
+                  <p className={styles.small_txt}>Our Vision</p>
+
+                  <h2 ref={scrollTitleTwo}>To shape the future of beauty and personal care in India through globally inspired innovation rooted in local insight.</h2>
+
+              </div>
+
+              <div className="col-xl-6 col-xxl-7 p-0">
+
+                  <div className={styles.top_vs_spc}>
+
+                      <p className={styles.small_txt}>Our Mission</p>
+
+                      <h2 ref={scrollTitleOne} className={styles.scroll_title}>To empower brands with globally informed, locally relevant beauty solutions spanning formulation, packaging development and scalable manufacturing.</h2>
+
+                  </div>
+
+                  
+              </div>
+              <div className="col-sm-12">
+
+                  <div className={styles.mbl_vm_dsgn}>
+
+                      <Image src="/assets/img/vission-mision-bnr-nw-mb.webp" width={800} height={800} alt="" className="img_rez"/>
+
+                  </div>
+
+              </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
       <section className={`common_spc ${styles.cametgthr}`}>
 
           <div className="container p-0">
@@ -373,47 +415,7 @@ export default function About() {
 
       </section>
 
-      <section className={`common_spc ${styles.vision_mission}`}>
-
-        <div className="container">
-
-           <div className="row justify-content-end">
-
-               <div className="col-xl-12 p-0">
- 
-                  <p className={styles.small_txt}>Our Vision</p>
-
-                  <h2 ref={scrollTitleTwo}>To shape the future of beauty and personal care in India through globally inspired innovation rooted in local insight.</h2>
-
-               </div>
-
-               <div className="col-xl-6 col-xxl-7 p-0">
-
-                  <div className={styles.top_vs_spc}>
-
-                       <p className={styles.small_txt}>Our Mission</p>
-
-                       <h2 ref={scrollTitleOne} className={styles.scroll_title}>To empower brands with globally informed, locally relevant beauty solutions spanning formulation, packaging development and scalable manufacturing.</h2>
-
-                  </div>
- 
-                  
-               </div>
-               <div className="col-sm-12">
-
-                  <div className={styles.mbl_vm_dsgn}>
-  
-                       <Image src="/assets/img/vission-mision-bnr-nw-mb.webp" width={800} height={800} alt="" className="img_rez"/>
-
-                  </div>
-
-               </div>
-
-           </div>
-
-        </div>
-
-      </section>
+     
       
       {/* <section className={`common_spc ${styles.idea_section} ${styles.gry_wht_bg}`}>
    

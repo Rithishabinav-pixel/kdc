@@ -18,7 +18,7 @@ export default function innovation(){
 
                 <div className="row align-items-center">
 
-                    <div className="col-sm-12 col-lg-5 col-xl-5 col-xxl-4" data-aos="fade-right">
+                    <div className="col-sm-12 col-lg-6 col-xl-5 col-xxl-4" data-aos="fade-right">
 
                         <h1 className="bnr_titl">Bringing Global Beauty Innovation Closer to India.</h1>
 

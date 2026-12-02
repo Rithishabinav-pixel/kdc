@@ -1,7 +1,7 @@
 .innovtn_hro {
     background-image: url('/assets/img/innovation_bnr.webp');
     background-repeat: no-repeat;
-    background-size: 65%;
+    background-size: cover;
     background-position: center right;
     padding: 160px 0 120px 0px;
     position: relative;
@@ -59,16 +59,9 @@
 }
 
 @media screen and (max-width: 1200px) {
-    /* .innovtn_hro::after{
-        position: absolute;
-        background-color: #000;
-        opacity: 0.4;
-        left: 0px;
-        top: 0px;
-        content: '';
-        width: 100%;
-        height: 100%; 
-    } */
+    .innovtn_hro { 
+        background-size: 150%;
+    }
     .innovtn_hro h1, .innovtn_hro p{
         color: #000;
     }

@@ -204,7 +204,7 @@ export default function Home() {
 
                             <div className="slider_img_two">
 
-                                  <Image src="/assets/img/hero-bnr-img-2.webp" width={815} height={850} alt="" className="img_rez" />
+                                  <Image src="/assets/img/hero-bnr-img-3.webp" width={815} height={850} alt="" className="img_rez" />
 
                             </div>
 
@@ -247,7 +247,7 @@ export default function Home() {
 
                             <div className="slider_img_three">
 
-                                  <Image src="/assets/img/hero-bnr-img-3.webp" width={815} height={850} alt="" className="img_rez" />
+                                  <Image src="/assets/img/hero-bnr-img-4.webp" width={815} height={850} alt="" className="img_rez" />
 
                             </div>
 
