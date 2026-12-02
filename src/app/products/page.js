@@ -343,7 +343,7 @@ Combining international innovation with Clarion's Indian market insights, we bri
                                           }`}
                                         >
                                           <div className={`accordion-body ${styles.accrd_bdy}`}>
-                                            {item.content}
+                                            <p>{item.content}</p>
                                           </div>
                                         </div>
 
@@ -405,7 +405,7 @@ Combining international innovation with Clarion's Indian market insights, we bri
                                               }`}
                                             >
                                               <div className={`accordion-body ${styles.accrd_bdy}`}>
-                                                {item.content}
+                                                <p>{item.content}</p>
                                               </div>
                                             </div>
 
@@ -442,7 +442,7 @@ Combining international innovation with Clarion's Indian market insights, we bri
 
                   <div className="row justify-content-end">
 
-                    <div className="col-md-12 col-xl-5">
+                    <div className="col-md-12 col-xl-5 p-0">
 
                       <div className={styles.prd_dsgn_cnt} data-aos="fade-left">
 
@@ -527,7 +527,7 @@ Our focus is on formulation possibilities that bring together product performanc
 
                         <p>Connect with our team to discover skincare and haircare formulation possibilities and explore solutions aligned with your brand's vision.</p>
 
-                        <Link href="/contact-us" className="wht_btn"> <span>Explore Formulations</span> <Image src="/assets/img/blu-arr.svg" alt="Logo" width={24} height={24}/></Link>
+                        <Link href="/contact-us" className="wht_btn"> <span>Contact Us</span> <Image src="/assets/img/blu-arr.svg" alt="Logo" width={24} height={24}/></Link>
 
 
                        </div>
@@ -715,7 +715,7 @@ Our focus is on formulation possibilities that bring together product performanc
 
                                 </select>
 
-                              <input type="text" placeholder="Country / Location" />
+                              <input type="text" placeholder="Location" />
 
                               <textarea placeholder="Tell us about your project" />
 

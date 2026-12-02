@@ -208,6 +208,16 @@ h2.pac_for_txt {
 .prd_dsgn_mb_img {
     display: none;
 }
+.accrd_bdy p{
+    margin-bottom: 0px;
+    min-height: 50px;
+}
+.call_action_cnt a{
+   border-color: transparent;
+}
+.call_action_cnt a:hover img{
+   filter: brightness(10);
+}
 
 
 

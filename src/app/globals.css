@@ -170,7 +170,7 @@ body a {
 }
 .nav_menu_btn p{
   margin-bottom: 0px;
-  color: #0000B0;
+  color: #2c20d1;
   font-family: var(--font-pliant), sans-serif;
   font-size: 20px;
   line-height: 28px;
@@ -181,7 +181,7 @@ body a {
   font-family: var(--font-pliant), sans-serif;
   color: #fff;
   /* background-color: #2c20d1; */
-  background-color: #0000B0;
+  background-color: #2c20d1;
   padding: 14px 22px;
   font-size: 16px;
   font-weight: 400;
@@ -198,7 +198,7 @@ body a {
 }
 .common_btn:hover, .wht_btn:hover, .input_tag button:hover { 
    /* background-color: #EA2869; */
-   background-color: #faaf2b;
+   background-color: #faaf2b; 
 }
 .wht_btn:hover {
   color: #fff;
@@ -313,7 +313,7 @@ h2.slider_caption, h1.bnr_titl {
 .counterSection h3{
   font-size: 72px;
   line-height: 80px;
-  color: #0000B0;
+  color: #2c20d1;
   font-weight: 200;
   text-align: center;
   width: 100%;
@@ -414,7 +414,7 @@ h2.slider_caption, h1.bnr_titl {
   overflow: hidden;
 }
 .product_slider .swipercard a{
-   background-color: #0000B0;
+   background-color: #2c20d1;
    padding: 15px;
    font-size: 16px;
    font-weight: 400;
@@ -600,7 +600,7 @@ footer p{
   flex-wrap: wrap;
 }
 .br_wdth {
-  border-bottom: 1px solid #0000B0;
+  border-bottom: 1px solid #2c20d1;
   padding-bottom: 80px;
 }
 .ftr_links {
@@ -829,7 +829,7 @@ footer .social_link li img{
   min-height: 120px;
 }
 .cpb_crd .cpb_crd_cnt{
-  background-color: #0000B0;
+  background-color: #2c20d1;
   padding: 12px;
   position: absolute;
   bottom: 0px;
@@ -956,11 +956,11 @@ footer .social_link li img{
 
 }
 #home_slider .carousel-indicators button{
-  background-color: #0000B0;
+  background-color: #2c20d1;
   width: 10px;
   height: 9px;
   border-radius: 100px;
-  border: 1px solid #0000B0;
+  border: 1px solid #2c20d1;
   transition: all .2s;
 }
 #home_slider .carousel-indicators button.active{
