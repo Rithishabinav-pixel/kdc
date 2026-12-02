@@ -35,7 +35,7 @@ export default function Capabilities({CapData}) {
             slidesPerView: 2,
           },
           1024: {
-            slidesPerView: 3,
+            slidesPerView: 2,
           },
           1200: {
             slidesPerView: 3,
@@ -51,6 +51,9 @@ export default function Capabilities({CapData}) {
           },
           2800: {
             slidesPerView: 5,
+          },
+          3000: {
+            slidesPerView: 6,
           },
         }}
       >
