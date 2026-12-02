@@ -8,7 +8,7 @@ import CommonSwiper from "./components/CommonSwiper";
 import PackageSwiper from "./components/PackageSwiper";
 import Capabilities from "./components/Capabilities";
 import GsapTitle from "./components/GsapTitle";
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 
 
@@ -77,10 +77,12 @@ const capabilitiesData = [
 
 export default function Home() {
 
-
   const sliderRef = useRef(null);
 
+  const [isMobile, setIsMobile] = useState(false);
+
   useEffect(() => {
+    
 
       let carousel;
 
@@ -108,6 +110,25 @@ export default function Home() {
       };
 
   }, []);
+
+  useEffect(() => {
+
+    
+
+    const checkScreen = () => {
+      setIsMobile(window.innerWidth <= 767);
+    };
+
+    checkScreen();
+
+    window.addEventListener("resize", checkScreen);
+
+    return () => {
+      window.removeEventListener("resize", checkScreen);
+    };
+
+
+  }, [])
 
 
 
@@ -356,7 +377,7 @@ export default function Home() {
 
                      </div>
                         
-                      <p data-aos="fade-up"  data-aos-delay="2200">kdc/one brings global formulation, innovation and packaging design expertise to help brands develop distinctive beauty and personal care products. Its technical expertise supports product development and premium packaging solutions. </p>
+                      <p data-aos="fade-up" data-aos-delay={isMobile ? "0" : "2200"}>kdc/one brings global formulation, innovation and packaging design expertise to help brands develop distinctive beauty and personal care products. Its technical expertise supports product development and premium packaging solutions. </p>
 
                   </div>
                   
@@ -381,7 +402,7 @@ export default function Home() {
 
                      {/* <Image src="/assets/img/arrow-one.svg"  alt="Arrow" width={270} height={30}/> */}
                         
-                      <p data-aos="fade-left"  data-aos-delay="2200">Clarion brings knowledge of the Indian market and manufacturing experience, supporting Beauty and Personal Care brands with locally relevant solutions. Together, these strengths address evolving consumer needs and market opportunities.</p>
+                      <p data-aos="fade-left"  data-aos-delay={isMobile ? "0" : "2200"}>Clarion brings knowledge of the Indian market and manufacturing experience, supporting Beauty and Personal Care brands with locally relevant solutions. Together, these strengths address evolving consumer needs and market opportunities.</p>
 
                   </div>
 

@@ -5,60 +5,59 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import PhoneInputTag from "../components/PhoneInputTag";
+import { useForm } from "react-hook-form";
 
 export default function products(){
 
-    // const [name, setName] = useState("");
-    // const [designation, setDesignation] = useState("");
-    // const [email, setEmail] = useState("");
-    // const [mobile, setMobile] = useState("");
-    // const [service, setService] = useState("");
-
-    const [errors, setErrors] = useState({});
+    const {
+      register,
+      handleSubmit,
+      formState: { errors },
+    } = useForm()
     
-
-    const [formData, setFormData] = useState({
-        name: "",
-        email: "",
-        number: "",
-        location: "",
-        msng: "",
-      });
     
-      const handleChange = (e) => {
-        setFormData({
-          ...formData,
-          [e.target.name]: e.target.value,
-        });
-      };
+    // const [formData, setFormData] = useState({
+    //     name: "",
+    //     email: "",
+    //     number: "",
+    //     location: "",
+    //     msng: "",
+    //   });
     
-      const sendMail = async (e) => {
+    //   const handleChange = (e) => {
+    //     setFormData({
+    //       ...formData,
+    //       [e.target.name]: e.target.value,
+    //     });
+    //   };
+    
+    //   const sendMail = async (e) => {
 
     
-        const res = await fetch("/api/send-mail", {
-          method: "POST",
-          headers: {
-            "Content-Type": "application/json",
-          },
-          body: JSON.stringify(formData),
-        });
+    //     const res = await fetch("/api/send-mail", {
+    //       method: "POST",
+    //       headers: {
+    //         "Content-Type": "application/json",
+    //       },
+    //       body: JSON.stringify(formData),
+    //     });
     
-        const result = await res.json();
+    //     const result = await res.json();
     
-        if (result.success) {
-          alert("Mail sent successfully!");
+    //     if (result.success) {
+    //       alert("Mail sent successfully!");
     
-          setFormData({
-            name: "",
-            email: "",
-            number: "",
-            location: "",
-            msng: "",
-          });
-        } else {
-          alert("Mail sending failed!");
-        }
-      };
+    //       setFormData({
+    //         name: "",
+    //         email: "",
+    //         number: "",
+    //         location: "",
+    //         msng: "",
+    //       });
+    //     } else {
+    //       alert("Mail sending failed!");
+    //     }
+    //   };
 
     
 
@@ -135,14 +134,77 @@ Share your requirements with us, and our team will connect with you to explore t
 
                             <h3 className="frm_titl">Tell Us About Yourself</h3>
                             
-                            <form onSubmit={sendMail}>
+                            <form onSubmit={handleSubmit(console.log)}>
 
-                              <input type="text" name="name" value={formData.name} onChange={handleChange} placeholder="Full Name" />
-                            
+                              <div className={styles.form_tag}>
 
-                              {/* <input type="text" placeholder="Company Name" /> */}
+                                <input type="text" {...register("firstName", {
+                                    required: "Full Name is Required",
+                                  })} placeholder="Full Name"/>
 
-                              <input type="text" name="designation" value={formData.designation} onChange={handleChange} placeholder="Designation" />
+                                <p>{errors.firstName?.message}</p>
+
+                              </div>
+                              <div className={styles.form_tag}>
+
+                                <input type="text" {...register("designation", {
+                                    required: "Designation was Required",
+                                  })} placeholder="Designation"/>
+
+                                <p>{errors.designation?.message}</p>
+
+                              </div>
+                              <div className={styles.form_tag}>
+
+                                <input type="text" {...register("email", {
+                                    required: "Email Address is Required",
+                                    pattern: { value: /^\S+@\S+\.\S+$/, message: "Invalid email" },
+                                  })} placeholder="Email Address"/>
+
+                                <p>{errors.email?.message}</p>
+
+                              </div>
+                              <div className={styles.form_tag}>
+
+                                 <PhoneInputTag name="number" {...register("number", {
+                                    required: "Number was Required",
+                                    minLength: { value: 2, message: "Min length is 2" },
+                                  })}>
+                                
+                                </PhoneInputTag>
+                                <p>{errors.number?.message}</p>
+
+                              </div>
+                              <div className={styles.form_tag}>
+                                 <select {...register("Service Required", { required: "Pick a role" })}>
+                                     {/* <option>Service Required</option> */}
+                                    <option value="">--Service Required--</option>
+                                    <option value="Formulation">Formulation</option>
+                                    <option value="Packaging">Packaging</option>
+                                </select>
+                                <p>{errors.role?.message}</p>
+                              </div>
+
+                              <div className={styles.form_tag}>
+
+                                <input type="text" {...register("location", {
+                                    required: "Location Required",
+                                  })} placeholder="Location"/>
+
+                                <p>{errors.email?.message}</p>
+
+                              </div>
+
+                              <div className={styles.form_tag}>
+
+                              <textarea name="msng" placeholder="Tell us about your project" /> 
+
+                              </div>
+
+
+                              
+
+                              {/* <input type="text" name="designation" value={formData.designation} onChange={handleChange} placeholder="Designation" />
 
                               <input type="text" name="email" value={formData.email} onChange={handleChange} placeholder="Email Address" /> 
                               
@@ -164,11 +226,9 @@ Share your requirements with us, and our team will connect with you to explore t
 
                               <input name="location" value={formData.location} onChange={handleChange} type="text" placeholder="Location" />
 
-                              <textarea name="msng" value={formData.msng} onChange={handleChange} placeholder="Tell us about your project" />
+                              <textarea name="msng" value={formData.msng} onChange={handleChange} placeholder="Tell us about your project" /> */}
 
                                 <div className="input_tag">
- 
-                                    {/* <input type="text" placeholder="Enter your email address"/> */}
 
                                     <button type="submit">Submit <Image src="/assets/img/right_arrow_icn.svg" alt="" width={24} height={24}/></button>
 

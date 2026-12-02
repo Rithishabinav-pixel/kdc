@@ -996,7 +996,7 @@ footer .social_link li img{
   display: flex;
   flex-wrap: wrap;
   width: 100%;
-  gap: 20px;
+  gap: 15px;
 }
 .form_crd form input, .form_crd form select, .form_crd form textarea{
   width: 100%;
@@ -1242,6 +1242,12 @@ footer .addr_txt img{
 }
 .slider_content {
   background-color: #fff;
+}
+.form_crd p{
+  margin-bottom: 0px;
+  color: red !important;
+  margin-top: 5px;
+  font-size: 12px;
 }
 
 
@@ -1914,7 +1920,12 @@ h2 br{
 }
 
 @media screen and (max-width: 527px){
-
+   .social_link {
+    position: absolute;
+    bottom: 5.3%;
+    left: 50%;
+    transform: translateX(-50%);
+   }
   .cpb_crd img{
     height: 355px;
   }
