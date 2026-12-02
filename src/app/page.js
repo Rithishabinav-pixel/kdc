@@ -152,7 +152,7 @@ export default function Home() {
 
                                  <div className="slider_content">
 
-                                  <h2 className="slider_caption">Beauty Innovation, Brought Closer to India.</h2>
+                                  <h2 className="slider_caption">Beautyyy Innovation, Brought Closer to India.</h2>
 
                                   <p>From sophisticated formulations to precision engineered cosmetics packaging, we help beauty brands create market-ready products for Indian and global markets. </p>
 
