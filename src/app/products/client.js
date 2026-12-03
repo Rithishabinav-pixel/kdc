@@ -111,7 +111,7 @@ export default function products(){
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({
-                    name: data.name,
+                    name: data.firstName,
                     designation: data.designation,
                     email: data.email,
                     phone: data.mobile,
@@ -764,30 +764,6 @@ Our focus is on formulation possibilities that bring together product performanc
 
 
                               
-
-                              {/* <input type="text" name="designation" value={formData.designation} onChange={handleChange} placeholder="Designation" />
-
-                              <input type="text" name="email" value={formData.email} onChange={handleChange} placeholder="Email Address" /> 
-                              
-
-                              <PhoneInputTag name="number" value={formData.number} onChange={handleChange} >
-                                
-                              </PhoneInputTag>
-                              
-
-                              
-
-                              <select name="service" onChange={handleChange} >
-                                    
-                                    <option>Service Required</option>
-                                    <option value="Formulation">Formulation</option>
-                                    <option value="Packaging">Packaging</option>
-
-                                </select>
-
-                              <input name="location" value={formData.location} onChange={handleChange} type="text" placeholder="Location" />
-
-                              <textarea name="msng" value={formData.msng} onChange={handleChange} placeholder="Tell us about your project" /> */}
 
                                 <div className="input_tag">
 

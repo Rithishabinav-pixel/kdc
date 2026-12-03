@@ -58,8 +58,8 @@ export async function POST(request) {
                <tr>
                   <td colspan="4" valign="center" align="center"
                      style="background: rgba(255, 255, 255, 0.85);backdrop-filter: blur(5px);padding: 10px 0px;">
-                     <a href="https://www.kdconeclarion.com/" target="_blank"><img
-                           src="" width="200" /></a>
+                     <a href="https://www.kdconeclarion.com/" target="_blank"><img  
+                           src="https://www.kdconeclarion.com/assets/img/main_logo.svg" width="200" /></a>
                   </td>
                </tr>
                <tr> 

@@ -202,29 +202,7 @@ Share your requirements with us, and our team will connect with you to explore t
 
                               
 
-                              {/* <input type="text" name="designation" value={formData.designation} onChange={handleChange} placeholder="Designation" />
-
-                              <input type="text" name="email" value={formData.email} onChange={handleChange} placeholder="Email Address" /> 
                               
-
-                              <PhoneInputTag name="number" value={formData.number} onChange={handleChange} >
-                                
-                              </PhoneInputTag>
-                              
-
-                              
-
-                              <select name="service" onChange={handleChange} >
-                                    
-                                    <option>Service Required</option>
-                                    <option value="Formulation">Formulation</option>
-                                    <option value="Packaging">Packaging</option>
-
-                                </select>
-
-                              <input name="location" value={formData.location} onChange={handleChange} type="text" placeholder="Location" />
-
-                              <textarea name="msng" value={formData.msng} onChange={handleChange} placeholder="Tell us about your project" /> */}
 
                                 <div className="input_tag">
 
