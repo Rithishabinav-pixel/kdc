@@ -2,11 +2,35 @@
 import nodemailer from "nodemailer";
 import { NextResponse } from "next/server";
 
+function escapeHtml(value) {
+  return String(value ?? "").replace(/[&<>"']/g, (c) => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;",
+  }[c]));
+}
+
 export async function POST(request) {
 
   try {
-    const { name, email, number, location, msng } =
+    const { name, designation, email, phone, service, location, message } =
       await request.json();
+
+    if (!name || !String(name).trim() || !email || !String(email).trim() || !phone || !String(phone).trim()) {
+      return NextResponse.json(
+        { success: false, message: "Missing required fields" },
+        { status: 400 }
+      );
+    }
+
+    if (!/^\S+@\S+\.\S+$/.test(email)) {
+      return NextResponse.json(
+        { success: false, message: "Invalid email address" },
+        { status: 400 }
+      );
+    }
 
     const transporter = nodemailer.createTransport({
       service: "gmail",
@@ -23,11 +47,13 @@ export async function POST(request) {
       subject: "New Website Enquiry",
       html: `
         <h2>New Contact Enquiry</h2>
-        <p>Name: ${name}</p>
-        <p>Email: ${email}</p>
-        <p>Phone: ${number}</p>
-        <p>Message: ${location}</p>
-        <p>Message: ${msng}</p>
+        <p>Name: ${escapeHtml(name)}</p>
+        <p>Designation: ${escapeHtml(designation)}</p>
+        <p>Email: ${escapeHtml(email)}</p>
+        <p>Phone: ${escapeHtml(phone)}</p>
+        <p>Service: ${escapeHtml(service)}</p>
+        <p>Location: ${escapeHtml(location)}</p>
+        <p>Message: ${escapeHtml(message)}</p>
       `,
     });
 

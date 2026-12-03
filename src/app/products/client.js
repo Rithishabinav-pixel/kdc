@@ -12,6 +12,7 @@ import { SplitText } from "gsap/SplitText";
 import GsapTitle from "../components/GsapTitle";
 import PhoneInputTag from "../components/PhoneInputTag";
 import PackageSwiper from "../components/PackageSwiper";
+import { useForm } from "react-hook-form";
 
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
@@ -90,50 +91,48 @@ export default function products(){
   });
 
 
-    const [name, setName] = useState("");
-    const [designation, setDesignation] = useState("");
-    const [email, setEmail] = useState("");
-    const [mobile, setMobile] = useState("");
-    const [service, setService] = useState("");
+    const {
+        register,
+        control,
+        handleSubmit,
+        formState: { errors },
+        reset,
+    } = useForm();
 
-    const [errors, setErrors] = useState({});
+    const [isSubmitting, setIsSubmitting] = useState(false);
+    const [submitStatus, setSubmitStatus] = useState(null);
 
-    const handleSubmit = (e) => {
-        e.preventDefault();
+    const onSubmit = async (data) => {
+        setIsSubmitting(true);
+        setSubmitStatus(null);
 
-        let newErrors = {};
+        try {
+            const res = await fetch("/api/send-mail", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    name: data.name,
+                    designation: data.designation,
+                    email: data.email,
+                    phone: data.mobile,
+                    service: data.service,
+                    location: data.location,
+                    message: data.message,
+                }),
+            });
 
-        // Name validation
-        if (!name.trim()) {
-            newErrors.name = "Please enter your name";
-        }
-        if (!designation.trim()) {
-            newErrors.designation = "Please enter your designation";
-        }
+            const result = await res.json();
 
-        if (!service.trim()) {
-            newErrors.service = "Please select your service";
-        }
-
-        // Email validation
-        if (!email.trim()) {
-            newErrors.email = "Please enter your email";
-        } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-            newErrors.email = "Please enter a valid email";
-        }
-
-        // Mobile validation
-        if (!mobile.trim()) {
-            newErrors.mobile = "Please enter mobile number";
-        } else if (!/^[0-9]{10}$/.test(mobile)) {
-            newErrors.mobile = "Enter a valid 10-digit mobile number";
-        }
-
-        setErrors(newErrors);
-
-        // If no errors
-        if (Object.keys(newErrors).length === 0) {
-            alert("Form submitted successfully!");
+            if (result.success) {
+                setSubmitStatus({ ok: true, text: "Thank you! Your enquiry has been sent successfully." });
+                reset();
+            } else {
+                setSubmitStatus({ ok: false, text: "Something went wrong. Please try again." });
+            }
+        } catch (error) {
+            setSubmitStatus({ ok: false, text: "Something went wrong. Please try again." });
+        } finally {
+            setIsSubmitting(false);
         }
     };
 
@@ -688,48 +687,57 @@ Our focus is on formulation possibilities that bring together product performanc
 
                             <h3 className="frm_titl">Tell Us About Yourself</h3>
                           
-                            <form onSubmit={handleSubmit}>
+                            <form onSubmit={handleSubmit(onSubmit)}>
 
-                              <input type="text" value={name} onChange={(e) => setName(e.target.value)} placeholder="Full Name" className={errors.name ? "input-error" : ""} />
-
+                              <input type="text" {...register("name", { required: "Please enter your name" })} placeholder="Full Name" className={errors.name ? "input-error" : ""} />
+                              {errors.name && <p>{errors.name.message}</p>}
 
                               {/* <input type="text" placeholder="Company Name" /> */}
 
-                              <input type="text" value={designation} onChange={(e) => setDesignation(e.target.value)} placeholder="Designation" className={errors.designation ? "input-error" : ""} />
+                              <input type="text" {...register("designation", { required: "Please enter your designation" })} placeholder="Designation" className={errors.designation ? "input-error" : ""} />
+                              {errors.designation && <p>{errors.designation.message}</p>}
 
-                              <input type="text" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="Email Address" className={errors.email ? "input-error" : ""} /> 
+                              <input type="text" {...register("email", { required: "Please enter your email", pattern: { value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, message: "Please enter a valid email" } })} placeholder="Email Address" className={errors.email ? "input-error" : ""} />
+                              {errors.email && <p>{errors.email.message}</p>}
+
+                              <PhoneInputTag
+                                name="mobile"
+                                control={control}
+                                rules={{
+                                    required: "Please enter mobile number",
+                                    minLength: { value: 10, message: "Enter a valid mobile number" }
+                                }}
+                              />
+                              {errors.mobile && <p>{errors.mobile.message}</p>}
 
 
-                              <PhoneInputTag value={mobile} onChange={(e) => setMobile(e.target.value)} className={errors.email ? "input-error" : ""}>
-                                
-                              </PhoneInputTag>
+                              <select {...register("service", { required: "Please select your service" })} className={errors.service ? "input-error" : ""}>
 
-
-
-
-                              <select value={service} onChange={(e) => setService(e.target.value)} className={errors.service ? "input-error" : ""}>
-                                    
                                     <option>Service Required</option>
                                     <option value="Formulation">Formulation</option>
                                     <option value="Packaging">Packaging</option>
 
                                 </select>
+                              {errors.service && <p>{errors.service.message}</p>}
 
-                              <input type="text" placeholder="Location" />
+                              <input type="text" {...register("location", { required: "Please enter your location" })} placeholder="Location" className={errors.location ? "input-error" : ""} />
+                              {errors.location && <p>{errors.location.message}</p>}
 
-                              <textarea placeholder="Tell us about your project" />
+                              <textarea {...register("message")} placeholder="Tell us about your project" />
 
                                 <div className="input_tag">
 
                                     {/* <input type="text" placeholder="Enter your email address"/> */}
 
-                                    <button type="submit">Submit <Image src="/assets/img/right_arrow_icn.svg" alt="" width={24} height={24}/></button>
+                                    <button type="submit" disabled={isSubmitting}>{isSubmitting ? "Submitting..." : "Submit"} <Image src="/assets/img/right_arrow_icn.svg" alt="" width={24} height={24}/></button>
 
                                 </div>
 
                             </form>
- 
+
                       </div>
+
+                      {submitStatus && <p style={{ color: submitStatus.ok ? "green" : "red", marginTop: "10px" }}>{submitStatus.text}</p>}
 
                   </div>
 

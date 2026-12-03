@@ -10,59 +10,49 @@ import { useForm } from "react-hook-form";
 export default function products(){
 
     const {
-      register,
+      register,control,
       handleSubmit,
       formState: { errors },
+      reset,
     } = useForm()
-    
-    
-    // const [formData, setFormData] = useState({
-    //     name: "",
-    //     email: "",
-    //     number: "",
-    //     location: "",
-    //     msng: "",
-    //   });
-    
-    //   const handleChange = (e) => {
-    //     setFormData({
-    //       ...formData,
-    //       [e.target.name]: e.target.value,
-    //     });
-    //   };
-    
-    //   const sendMail = async (e) => {
 
-    
-    //     const res = await fetch("/api/send-mail", {
-    //       method: "POST",
-    //       headers: {
-    //         "Content-Type": "application/json",
-    //       },
-    //       body: JSON.stringify(formData),
-    //     });
-    
-    //     const result = await res.json();
-    
-    //     if (result.success) {
-    //       alert("Mail sent successfully!");
-    
-    //       setFormData({
-    //         name: "",
-    //         email: "",
-    //         number: "",
-    //         location: "",
-    //         msng: "",
-    //       });
-    //     } else {
-    //       alert("Mail sending failed!");
-    //     }
-    //   };
+    const [isSubmitting, setIsSubmitting] = useState(false);
+    const [submitStatus, setSubmitStatus] = useState(null);
 
-    
+    const onSubmit = async (data) => {
+        setIsSubmitting(true);
+        setSubmitStatus(null);
 
-    
-    
+        try {
+            const res = await fetch("/api/send-mail", {
+                method: "POST",
+                headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({
+                    name: data.firstName,
+                    designation: data.designation,
+                    email: data.email,
+                    phone: data.number,
+                    service: data.service,
+                    location: data.location,
+                    message: data.msng,
+                }),
+            });
+
+            const result = await res.json();
+
+            if (result.success) {
+                setSubmitStatus({ ok: true, text: "Thank you! Your enquiry has been sent successfully." });
+                reset();
+            } else {
+                setSubmitStatus({ ok: false, text: "Something went wrong. Please try again." });
+            }
+        } catch (error) {
+            setSubmitStatus({ ok: false, text: "Something went wrong. Please try again." });
+        } finally {
+            setIsSubmitting(false);
+        }
+    };
+
 
 
     return(
@@ -134,7 +124,7 @@ Share your requirements with us, and our team will connect with you to explore t
 
                             <h3 className="frm_titl">Tell Us About Yourself</h3>
                             
-                            <form onSubmit={handleSubmit(console.log)}>
+                            <form onSubmit={handleSubmit(onSubmit)}>
 
                               <div className={styles.form_tag}>
 
@@ -166,22 +156,27 @@ Share your requirements with us, and our team will connect with you to explore t
                               </div>
                               <div className={styles.form_tag}>
 
-                                 <PhoneInputTag name="number" {...register("number", {
-                                    required: "Number was Required",
-                                    minLength: { value: 2, message: "Min length is 2" },
-                                  })}>
-                                
-                                </PhoneInputTag>
+                                <PhoneInputTag
+    name="number"
+    control={control}
+    rules={{
+        required: "Number is Required",
+        minLength: {
+            value: 10,
+            message: "Minimum length is 10"
+        }
+    }}
+/>
                                 <p>{errors.number?.message}</p>
 
                               </div>
                               <div className={styles.form_tag}>
-                                 <select {...register("Service Required", { required: "Pick a role" })}>
-                                     {/* <option>Service Required</option> */}
-                                    <option value="">--Service Required--</option>
-                                    <option value="Formulation">Formulation</option>
-                                    <option value="Packaging">Packaging</option>
-                                </select>
+                                 <select {...register("service", { required: "Service Required" })}>
+    <option value="">--Service Required--</option>
+    <option value="Formulation">Formulation</option>
+    <option value="Packaging">Packaging</option>
+</select>
+<p>{errors.service?.message}</p>
                                 <p>{errors.role?.message}</p>
                               </div>
 
@@ -191,13 +186,16 @@ Share your requirements with us, and our team will connect with you to explore t
                                     required: "Location Required",
                                   })} placeholder="Location"/>
 
-                                <p>{errors.email?.message}</p>
+                                <p>{errors.location?.message}</p>
 
                               </div>
 
                               <div className={styles.form_tag}>
 
-                              <textarea name="msng" placeholder="Tell us about your project" /> 
+                              <textarea
+    {...register("msng")}
+    placeholder="Tell us about your project"
+/> 
 
                               </div>
 
@@ -230,15 +228,15 @@ Share your requirements with us, and our team will connect with you to explore t
 
                                 <div className="input_tag">
 
-                                    <button type="submit">Submit <Image src="/assets/img/right_arrow_icn.svg" alt="" width={24} height={24}/></button>
+                                    <button type="submit" disabled={isSubmitting}>{isSubmitting ? "Submitting..." : "Submit"} <Image src="/assets/img/right_arrow_icn.svg" alt="" width={24} height={24}/></button>
 
                                 </div>
 
                           </form>
 
-                            
-
                         </div>
+
+                        {submitStatus && <p style={{ color: submitStatus.ok ? "green" : "red", marginTop: "10px" }}>{submitStatus.text}</p>}
 
                     </div>
 
