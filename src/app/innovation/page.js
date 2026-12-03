@@ -5,6 +5,31 @@ import styles from "./innovation.module.css";
 import Image from "next/image";
 import GsapTitle from "../components/GsapTitle";
 
+export const metadata = {
+  title: "Innovation & Mumbai Showroom | kdc/one Clarion Beauty",
+  description:
+    "Visit kdc/one Clarion Beauty's Mumbai showroom to explore innovative beauty packaging solutions, premium finishes and distinctive formats shaping the next generation of beauty products.",
+  alternates: {
+    canonical: "https://www.kdconeclarion.com/innovation",
+  },
+  openGraph: {
+    title: "Innovation & Mumbai Showroom | kdc/one Clarion Beauty",
+    description:
+      "Combining world-class beauty innovation, advanced formulation expertise and sophisticated packaging design with deep Asian market insights and established Indian manufacturing capabilities.",
+    url: "https://www.kdconeclarion.com/innovation",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Innovation & Mumbai Showroom | kdc/one Clarion Beauty",
+    description:
+      "Combining world-class beauty innovation, advanced formulation expertise and sophisticated packaging design with deep Asian market insights and established Indian manufacturing capabilities.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 export default function innovation(){
 
