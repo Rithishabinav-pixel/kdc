@@ -46,14 +46,62 @@ export async function POST(request) {
       replyTo: email,
       subject: "New Website Enquiry",
       html: `
-        <h2>New Contact Enquiry</h2>
-        <p>Name: ${escapeHtml(name)}</p>
-        <p>Designation: ${escapeHtml(designation)}</p>
-        <p>Email: ${escapeHtml(email)}</p>
-        <p>Phone: ${escapeHtml(phone)}</p>
-        <p>Service: ${escapeHtml(service)}</p>
-        <p>Location: ${escapeHtml(location)}</p>
-        <p>Message: ${escapeHtml(message)}</p>
+
+      <table align="center"
+      style="font-weight: normal;border-collapse: collapse;border: 0;margin-left: auto;margin-right: auto;padding: 0;font-family: Arial, sans-serif;color: #555559;background-color: white;font-size: 16px;line-height: 26px;width:600px;">
+      <tr>
+         <td
+            style="border-collapse: collapse;border: 1px solid #CCC;margin: 0;padding: 0;-webkit-text-size-adjust: none;color: #555559;font-family: Arial, sans-serif;font-size: 16px;line-height: 26px;">
+            <table
+               style="font-weight: normal;border-collapse: collapse;border: 0;margin: 0;padding: 0;font-family: Arial, sans-serif;"
+               border="0">
+               <tr>
+                  <td colspan="4" valign="center" align="center"
+                     style="background: rgba(255, 255, 255, 0.85);backdrop-filter: blur(5px);padding: 10px 0px;">
+                     <a href="https://www.kdconeclarion.com/" target="_blank"><img
+                           src="" width="200" /></a>
+                  </td>
+               </tr>
+               <tr> 
+                  <td>
+                     <h3 style="text-align:center;padding:10px;background-color:#2c20d1;color:#fff;margin:0px;">Website Enquiry</h3>
+                     <table
+                        style="margin-top:0px;padding:20px;width:600px;margin:0px; border-collapse: collapse;width:600px;">
+                        <tr style="text-align:left;background-color:#FFF;">
+                           <td width="220" style="border:1px solid #dedede;padding:10px;margin:0;">Full Name</td>
+                           <td style="border:1px solid #dedede;margin:0;padding:10px;">${escapeHtml(name)}</td>
+                        </tr>
+                        <tr style="text-align:left;background-color:#f4f5f7;">
+                           <td style="border:1px solid #dedede;padding:10px;margin:0;">Designation</td>
+                           <td style="border:1px solid #dedede;margin:0;padding:10px;">${escapeHtml(designation)}</td>
+                        </tr>
+                        <tr style="text-align:left;background-color:#FFF;">
+                           <td style="border:1px solid #dedede;padding:10px;margin:0;">Email Address</td>
+                           <td style="border:1px solid #dedede;margin:0;padding:10px;">${escapeHtml(email)}</td>
+                        </tr>
+                        <tr style="text-align:left;background-color:#f4f5f7;">
+                           <td style="border:1px solid #dedede;padding:10px;margin:0;">Number </td>
+                           <td style="border:1px solid #dedede;margin:0;padding:10px;"> +${escapeHtml(phone)}</td>
+                        </tr>
+                        <tr style="text-align:left;background-color:#FFF;">
+                           <td style="border:1px solid #dedede;padding:10px;margin:0;">Service</td>
+                           <td style="border:1px solid #dedede;margin:0;padding:10px;">${escapeHtml(service)}</td>
+                        </tr>
+                        <tr style="text-align:left;background-color:#f4f5f7;">
+                           <td style="border:1px solid #dedede;padding:10px;margin:0;">Location </td>
+                           <td style="border:1px solid #dedede;margin:0;padding:10px;">${escapeHtml(location)}</td>
+                        </tr>
+                        <tr style="text-align:left;background-color:#FFF;">
+                           <td style="border:1px solid #dedede;padding:10px;margin:0;">Message</td>
+                           <td style="border:1px solid #dedede;margin:0;padding:10px;">${escapeHtml(message)}</td>
+                        </tr>
+                     </table>
+                  </td>
+               </tr>
+            </table>
+         </td>
+      </tr>
+   </table>
       `,
     });
 

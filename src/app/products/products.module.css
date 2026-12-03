@@ -218,6 +218,9 @@ h2.pac_for_txt {
 .call_action_cnt a:hover img{
    filter: brightness(10);
 }
+.form_tag {
+    width: 100%;
+}
 
 
 
