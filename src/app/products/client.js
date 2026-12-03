@@ -91,13 +91,12 @@ export default function products(){
   });
 
 
-    const {
-        register,
-        control,
-        handleSubmit,
-        formState: { errors },
-        reset,
-    } = useForm();
+  const {
+    register,control,
+    handleSubmit,
+    formState: { errors },
+    reset,
+  } = useForm()
 
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [submitStatus, setSubmitStatus] = useState(null);
@@ -114,10 +113,10 @@ export default function products(){
                     name: data.firstName,
                     designation: data.designation,
                     email: data.email,
-                    phone: data.mobile,
+                    phone: data.number,
                     service: data.service,
                     location: data.location,
-                    message: data.message,
+                    message: data.msng,
                 }),
             });
 

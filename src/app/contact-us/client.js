@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import PhoneInputTag from "../components/PhoneInputTag";
 import { useForm } from "react-hook-form";
 
-export default function products(){
+export default function ContactUs(){
 
     const {
       register,control,
