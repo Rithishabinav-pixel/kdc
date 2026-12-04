@@ -74,12 +74,7 @@ export default function products(){
 
 
 
-  useEffect(() => {
-    window.scrollTo({
-        top: 0,
-        behavior: "instant"
-    });
-});
+ 
 
  
 
