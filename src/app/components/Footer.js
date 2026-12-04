@@ -86,8 +86,8 @@ export default function Footer(){
                      <h4>Products</h4>         
                      
                         <ul className="ftr_links">
-                            <li><Link href="/products">Skincare</Link></li>
-                            <li><Link href="/products">Haircare</Link></li>
+                            <li><a href="/products">Skincare</a></li>
+                            <li><a href="/products">Haircare</a></li>
                         </ul>
 
                    </div>
