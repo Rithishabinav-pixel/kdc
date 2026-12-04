@@ -68,13 +68,20 @@ export default function products(){
 
     })
 
+    ScrollTrigger.refresh(true);
+
     return () => mm.revert();
     
   });
 
 
 
- 
+  useEffect(() => {
+    window.scrollTo({
+        top: 0,
+        behavior: "instant"
+    });
+});
 
  
 

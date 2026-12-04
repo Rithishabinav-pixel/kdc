@@ -1,19 +1,11 @@
-"use client";
+
 
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState  } from "react";
+
 
 export default function Footer(){
-
-    useEffect(() => {
-        window.scrollTo({
-            top: 0,
-            behavior: "instant"
-        });
-    });
-
-
+    
    return(
 
     <>
