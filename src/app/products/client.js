@@ -4,7 +4,7 @@
 import Link from "next/link";
 import styles from "./products.module.css";
 import Image from "next/image";
-import { useEffect, useRef, useState, useLayoutEffect  } from "react";
+import { useEffect, useState  } from "react";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -41,11 +41,8 @@ export default function products(){
     
   ];
 
-  // const sectionRef  = useRef(null);
-
   useGSAP(() => {
 
-    // if (!careTitle.current) return;
 
     const mm = gsap.matchMedia();
 
@@ -69,27 +66,24 @@ export default function products(){
         );
       });
 
-      // gsap.timeline(
-      //   {
-      //     scrollTrigger: {
-      //       trigger: sectionRef.current,
-      //       start: "top top",
-      //       end: "+=200%",
-      //       scrub: true,
-      //       markers: true,
-      //       pin: true,
-      //       pinSpacing:false,
-      //       anticipatePin: true,
-      //     }
-      //   }
-      // );
-
     })
 
     return () => mm.revert();
     
   });
 
+
+
+  useEffect(() => {
+    window.scrollTo({
+        top: 0,
+        behavior: "instant"
+    });
+});
+
+ 
+
+ 
 
   const {
     register,control,

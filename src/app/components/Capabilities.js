@@ -29,7 +29,7 @@ export default function Capabilities({CapData}) {
         navigation={true}
         breakpoints={{
           650: {
-            slidesPerView: 2,
+            slidesPerView: 1,
           },
           768: {
             slidesPerView: 2,
@@ -66,8 +66,14 @@ export default function Capabilities({CapData}) {
 
             <div className="cpb_crd">
 
-                <Image src={datas.img} width={360} height={522} alt="" />
+              <div className="cpd_img">
 
+              <Image src={datas.img} width={700} height={746} alt="" />
+
+
+              </div>
+
+               
                 <div className="cpb_crd_cnt">
 
                     <h3>{datas.title}</h3>

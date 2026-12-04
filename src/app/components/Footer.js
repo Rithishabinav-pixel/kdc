@@ -1,11 +1,10 @@
+
+
 import Image from "next/image";
 import Link from "next/link";
 
 
 export default function Footer(){
-
-    
-
    return(
 
     <>
@@ -56,13 +55,13 @@ export default function Footer(){
                       <h4>Capabilities</h4>        
 
                         <ul className="ftr_links">
-                            <li><Link href="/">Injection Moulding</Link></li>
-                            <li><Link href="/">Metallisation</Link></li>
-                            <li><Link href="/">Screen Printing</Link></li>
-                            <li><Link href="/">Hot Foil Stamping</Link></li>
-                            <li><Link href="/">Packaging Design and Engineering</Link></li>
-                            <li><Link href="/">Formulation Innovation</Link></li>
-                            <li><Link href="/">Product Development</Link></li>
+                            <li>Injection Moulding</li>
+                            <li>Metallisation</li>
+                            <li>Screen Printing</li>
+                            <li>Hot Foil Stamping</li>
+                            <li>Packaging Design and Engineering</li>
+                            <li>Formulation Innovation</li>
+                            <li>Product Development</li>
                         </ul>
 
                    </div>
@@ -88,7 +87,6 @@ export default function Footer(){
                         <ul className="ftr_links">
                             <li><Link href="/products">Skincare</Link></li>
                             <li><Link href="/products">Haircare</Link></li>
-                            {/* <li><Link href="/products">Sun Protection</Link></li> */}
                         </ul>
 
                    </div>
@@ -176,7 +174,7 @@ export default function Footer(){
                             {/* <li><Link href="" ><Image src="/assets/img/facebook.svg" alt="" width={20} height={20}/> </Link></li> */}
                             {/* <li><Link href="" ><Image src="/assets/img/twitter.svg" alt="" width={14} height={12}/> </Link></li> */}
                             <li><Link href="https://www.instagram.com/kdc.one" target="_blank"> <Image src="/assets/img/instagram-icon.svg" alt="" width={18} height={18}/></Link></li>
-                            <li><Link href="https://www.linkedin.com/company/kdc-corporate" target="_blank"> <Image src="/assets/img/Linked-in.svg" alt="" width={18} height={18}/></Link></li>
+                            <li><Link href="https://www.linkedin.com/company/clarioncosmetics" target="_blank"> <Image src="/assets/img/Linked-in.svg" alt="" width={18} height={18}/></Link></li>
                         </ul>
                         
                     </div>

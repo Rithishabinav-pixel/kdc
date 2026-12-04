@@ -611,7 +611,7 @@ footer p{
   padding-bottom: 10px;
 }
 
-footer h4, .ftr_links li a{
+footer h4, .ftr_links li a, footer h4, .ftr_links li{
    color: #000;
    font-weight: 300;
    font-size: 16px;
@@ -1541,15 +1541,10 @@ footer .addr_txt img{
     display: block;
   }
   .cpb_crd .cpb_crd_cnt{ 
-    position: relative;
+    /* position: relative; */
     margin: 0px;
   }
-  .cpb_crd p {
-    min-height: 160px;
-  }
-  .cpb_crd h3 {
-    min-height: 100px;
-  }
+  
 }
 
 @media screen and (max-width: 991px) {
@@ -1722,6 +1717,16 @@ h2 br{
 }
 
 @media screen and (max-width: 768px){
+  /* .cpb_crd p {
+    min-height: 160px;
+  }
+  .cpb_crd h3 {
+    min-height: 100px;
+  } */
+  .cpb_crd {
+    background-color: #fff;
+    height: 500px;
+  }
   .cpy_txt{
     text-align: center;
   }
@@ -1954,10 +1959,13 @@ h2 br{
   .slider_section {
     padding-top: 130px;
   }
-  
-  /* .product_slider .swiper-horizontal .swiper-button-next, .product_slider .swiper-horizontal .swiper-button-next {
-    top: inherit !important
-  } */
+}
+
+@media screen and (max-width: 380px){
+  h2.slider_caption, h1.bnr_titl {
+    font-size: 40px;
+    line-height: 48px;
+  }
 }
 
 @media screen and (max-height: 600px) {
