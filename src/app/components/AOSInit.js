@@ -23,7 +23,8 @@ export default function AOSInit() {
     AOS.init({
       duration: 1000,
       once: false,
-      disableMutationObserver: false,
+      offset:100,
+      disableMutationObserver: true,
     });
 
     refreshAOS();
