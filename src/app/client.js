@@ -377,7 +377,7 @@ export default function Home() {
 
                      </div>
                         
-                      <p data-aos="fade-up" data-aos-delay={isMobile ? "0" : "2200"}>kdc/one brings global formulation, innovation and packaging design expertise to help brands develop distinctive beauty and personal care products. Its technical expertise supports product development and premium packaging solutions. </p>
+                      <p data-aos="fade-up" data-aos-delay={isMobile ? "0" : "1100"}>kdc/one brings global formulation, innovation and packaging design expertise to help brands develop distinctive beauty and personal care products. Its technical expertise supports product development and premium packaging solutions. </p>
 
                   </div>
                   
@@ -402,7 +402,7 @@ export default function Home() {
 
                      {/* <Image src="/assets/img/arrow-one.svg"  alt="Arrow" width={270} height={30}/> */}
                         
-                      <p data-aos="fade-left"  data-aos-delay={isMobile ? "0" : "2200"}>Clarion brings knowledge of the Indian market and manufacturing experience, supporting Beauty and Personal Care brands with locally relevant solutions. Together, these strengths address evolving consumer needs and market opportunities.</p>
+                      <p data-aos="fade-left"  data-aos-delay={isMobile ? "0" : "1100"}>Clarion brings knowledge of the Indian market and manufacturing experience, supporting Beauty and Personal Care brands with locally relevant solutions. Together, these strengths address evolving consumer needs and market opportunities.</p>
 
                   </div>
 
@@ -661,9 +661,9 @@ export default function Home() {
 
             </div>
 
-            <div className="col-lg-4 d-flex flex-column-reverse">
+            <div className="col-lg-4 d-flex align-items-end">
 
-              <div className="gt_spc_top" data-aos="fade-left">
+              <div className="gt_spc_tops" data-aos="fade-left" data-aos-offset="100">
 
                 <p className="cmmn_txt"> kdc/one Clarion Beauty combines kdc/one’s extensive formulation library across skincare and haircare, world-class R&D capabilities and global innovation expertise with Clarion’s deep understanding of the Indian market and established manufacturing footprint serving leading Indian and multinational brands.<br /><br />
 This partnership bridges global innovation with local market needs, enabling the development of differentiated, high-performance formulations tailored to Indian and Asian consumers, while creating a strong platform for beauty innovation and manufacturing excellence in India.
@@ -1016,7 +1016,7 @@ This partnership bridges global innovation with local market needs, enabling the
 
           <div className="row  justify-content-between align-items-end">
 
-            <div className="col-lg-12 col-xl-3" data-aos="fade-right">
+            <div className="col-lg-12 col-xl-3" data-aos="fade-right" data-aos-delay="0">
 
                 <div className="mbl_vw">
 
@@ -1070,7 +1070,7 @@ This partnership bridges global innovation with local market needs, enabling the
 
             </div>
 
-            <div className="col-lg-12 col-xl-3 order-1 order-sm-3" data-aos="fade-left">
+            <div className="col-lg-12 col-xl-3 order-1 order-sm-3" data-aos="fade-left" data-aos-delay="0">
 
               <div className="mbl_vw">
 

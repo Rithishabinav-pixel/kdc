@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import PhoneInputTag from "../components/PhoneInputTag";
 import { useForm } from "react-hook-form";
 
-export default function products(){
+export default function ContactUs(){
 
     const {
       register,control,
@@ -109,7 +109,7 @@ Share your requirements with us, and our team will connect with you to explore t
                                     {/* <li><Image src="/assets/img/facebook-i.svg" width={20} height={20} alt="" /></li>
                                     <li><Image src="/assets/img/twitter-i.svg" width={14} height={12} alt=""  /></li> */}
                                     <li><Link href="https://www.instagram.com/kdc.one" target="_blank"><Image src="/assets/img/instagram-icon-i.svg" width={18} height={18} alt=""  /></Link></li>
-                                    <li><Link href="https://www.linkedin.com/company/kdc-corporate" target="_blank"><Image src="/assets/img/Linked-in-i.svg" width={18} height={18} alt=""  /></Link></li>
+                                    <li><Link href="https://www.linkedin.com/company/clarioncosmetics" target="_blank"><Image src="/assets/img/Linked-in-i.svg" width={18} height={18} alt=""  /></Link></li>
 
                                   </ul>
 
@@ -202,29 +202,7 @@ Share your requirements with us, and our team will connect with you to explore t
 
                               
 
-                              {/* <input type="text" name="designation" value={formData.designation} onChange={handleChange} placeholder="Designation" />
-
-                              <input type="text" name="email" value={formData.email} onChange={handleChange} placeholder="Email Address" /> 
                               
-
-                              <PhoneInputTag name="number" value={formData.number} onChange={handleChange} >
-                                
-                              </PhoneInputTag>
-                              
-
-                              
-
-                              <select name="service" onChange={handleChange} >
-                                    
-                                    <option>Service Required</option>
-                                    <option value="Formulation">Formulation</option>
-                                    <option value="Packaging">Packaging</option>
-
-                                </select>
-
-                              <input name="location" value={formData.location} onChange={handleChange} type="text" placeholder="Location" />
-
-                              <textarea name="msng" value={formData.msng} onChange={handleChange} placeholder="Tell us about your project" /> */}
 
                                 <div className="input_tag">
 
@@ -232,7 +210,7 @@ Share your requirements with us, and our team will connect with you to explore t
 
                                 </div>
 
-                          </form>
+                            </form>
 
                         </div>
 

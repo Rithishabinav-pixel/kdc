@@ -4,7 +4,7 @@
 import Link from "next/link";
 import styles from "./products.module.css";
 import Image from "next/image";
-import { useEffect, useRef, useState, useLayoutEffect  } from "react";
+import { useEffect, useState  } from "react";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -41,11 +41,8 @@ export default function products(){
     
   ];
 
-  // const sectionRef  = useRef(null);
-
   useGSAP(() => {
 
-    // if (!careTitle.current) return;
 
     const mm = gsap.matchMedia();
 
@@ -69,35 +66,28 @@ export default function products(){
         );
       });
 
-      // gsap.timeline(
-      //   {
-      //     scrollTrigger: {
-      //       trigger: sectionRef.current,
-      //       start: "top top",
-      //       end: "+=200%",
-      //       scrub: true,
-      //       markers: true,
-      //       pin: true,
-      //       pinSpacing:false,
-      //       anticipatePin: true,
-      //     }
-      //   }
-      // );
-
     })
+
+    ScrollTrigger.refresh(true);
 
     return () => mm.revert();
     
   });
 
 
-    const {
-        register,
-        control,
-        handleSubmit,
-        formState: { errors },
-        reset,
-    } = useForm();
+
+ 
+
+ 
+
+ 
+
+  const {
+    register,control,
+    handleSubmit,
+    formState: { errors },
+    reset,
+  } = useForm()
 
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [submitStatus, setSubmitStatus] = useState(null);
@@ -111,13 +101,13 @@ export default function products(){
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({
-                    name: data.name,
+                    name: data.firstName,
                     designation: data.designation,
                     email: data.email,
-                    phone: data.mobile,
+                    phone: data.number,
                     service: data.service,
                     location: data.location,
-                    message: data.message,
+                    message: data.msng,
                 }),
             });
 
@@ -689,45 +679,83 @@ Our focus is on formulation possibilities that bring together product performanc
                           
                             <form onSubmit={handleSubmit(onSubmit)}>
 
-                              <input type="text" {...register("name", { required: "Please enter your name" })} placeholder="Full Name" className={errors.name ? "input-error" : ""} />
-                              {errors.name && <p>{errors.name.message}</p>}
+                              <div className={styles.form_tag}>
 
-                              {/* <input type="text" placeholder="Company Name" /> */}
+                                <input type="text" {...register("firstName", {
+                                    required: "Full Name is Required",
+                                  })} placeholder="Full Name"/>
 
-                              <input type="text" {...register("designation", { required: "Please enter your designation" })} placeholder="Designation" className={errors.designation ? "input-error" : ""} />
-                              {errors.designation && <p>{errors.designation.message}</p>}
+                                <p>{errors.firstName?.message}</p>
 
-                              <input type="text" {...register("email", { required: "Please enter your email", pattern: { value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/, message: "Please enter a valid email" } })} placeholder="Email Address" className={errors.email ? "input-error" : ""} />
-                              {errors.email && <p>{errors.email.message}</p>}
+                              </div>
+                              <div className={styles.form_tag}>
 
-                              <PhoneInputTag
-                                name="mobile"
-                                control={control}
-                                rules={{
-                                    required: "Please enter mobile number",
-                                    minLength: { value: 10, message: "Enter a valid mobile number" }
-                                }}
-                              />
-                              {errors.mobile && <p>{errors.mobile.message}</p>}
+                                <input type="text" {...register("designation", {
+                                    required: "Designation was Required",
+                                  })} placeholder="Designation"/>
+
+                                <p>{errors.designation?.message}</p>
+
+                              </div>
+                              <div className={styles.form_tag}>
+
+                                <input type="text" {...register("email", {
+                                    required: "Email Address is Required",
+                                    pattern: { value: /^\S+@\S+\.\S+$/, message: "Invalid email" },
+                                  })} placeholder="Email Address"/>
+
+                                <p>{errors.email?.message}</p>
+
+                              </div>
+                              <div className={styles.form_tag}>
+
+                                <PhoneInputTag
+    name="number"
+    control={control}
+    rules={{
+        required: "Number is Required",
+        minLength: {
+            value: 10,
+            message: "Minimum length is 10"
+        }
+    }}
+/>
+                                <p>{errors.number?.message}</p>
+
+                              </div>
+                              <div className={styles.form_tag}>
+                                 <select {...register("service", { required: "Service Required" })}>
+    <option value="">--Service Required--</option>
+    <option value="Formulation">Formulation</option>
+    <option value="Packaging">Packaging</option>
+</select>
+<p>{errors.service?.message}</p>
+                                <p>{errors.role?.message}</p>
+                              </div>
+
+                              <div className={styles.form_tag}>
+
+                                <input type="text" {...register("location", {
+                                    required: "Location Required",
+                                  })} placeholder="Location"/>
+
+                                <p>{errors.location?.message}</p>
+
+                              </div>
+
+                              <div className={styles.form_tag}>
+
+                              <textarea
+    {...register("msng")}
+    placeholder="Tell us about your project"
+/> 
+
+                              </div>
 
 
-                              <select {...register("service", { required: "Please select your service" })} className={errors.service ? "input-error" : ""}>
-
-                                    <option>Service Required</option>
-                                    <option value="Formulation">Formulation</option>
-                                    <option value="Packaging">Packaging</option>
-
-                                </select>
-                              {errors.service && <p>{errors.service.message}</p>}
-
-                              <input type="text" {...register("location", { required: "Please enter your location" })} placeholder="Location" className={errors.location ? "input-error" : ""} />
-                              {errors.location && <p>{errors.location.message}</p>}
-
-                              <textarea {...register("message")} placeholder="Tell us about your project" />
+                              
 
                                 <div className="input_tag">
-
-                                    {/* <input type="text" placeholder="Enter your email address"/> */}
 
                                     <button type="submit" disabled={isSubmitting}>{isSubmitting ? "Submitting..." : "Submit"} <Image src="/assets/img/right_arrow_icn.svg" alt="" width={24} height={24}/></button>
 

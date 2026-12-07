@@ -394,7 +394,7 @@ h2.slider_caption, h1.bnr_titl {
   background-size: cover;
 }
 .gt_spc_top {
-  margin-top: 500px;
+  padding-top: 500px;
 }
 .product_sliders, .package_slider{
   padding: 0px 0px 0px calc((100vw - 1530px) / 2);
@@ -611,7 +611,7 @@ footer p{
   padding-bottom: 10px;
 }
 
-footer h4, .ftr_links li a{
+footer h4, .ftr_links li a, footer h4, .ftr_links li{
    color: #000;
    font-weight: 300;
    font-size: 16px;
@@ -1169,8 +1169,8 @@ footer .addr_txt img{
 .international_Expertise .arrw_two:has(+ .aos-init.aos-animate) .drawLoop, .international_Expertise .arrw_one:has(+ .aos-init.aos-animate) .drawLoop{
   stroke-dasharray: 123;
   stroke-dashoffset: 123;
-  animation: drawLoop 15s linear forwards;
-  animation-delay: 1.2s;
+  animation: drawLoop 8s linear forwards;
+  animation-delay: .5s;
 }
 #myPath {
   stroke-width: 2px;
@@ -1196,7 +1196,7 @@ footer .addr_txt img{
 
 .international_Expertise .arrw_two:has(+ .aos-init.aos-animate) .crc_two, .international_Expertise .arrw_one:has(+ .aos-init.aos-animate) .crc_two {
   transform: scale(0);
-  animation: cri_two .5s linear forwards;
+  animation: cri_two .2s linear forwards;
   transform-origin: 20px 20px;
 }
 @keyframes cri_two{
@@ -1249,7 +1249,14 @@ footer .addr_txt img{
   margin-top: 5px;
   font-size: 12px;
 }
-
+.lft_cnt {
+  
+}
+.lft_cnt img {
+  position: absolute;
+  bottom: 40px;
+  left: 100%;
+}
 
 
 
@@ -1324,11 +1331,23 @@ footer .addr_txt img{
   .international_Expertise .container .row .mrg_tp_spc_one {
     margin-top: 500px;
   }
-  .lft_cnt .line_img {
+  /* .lft_cnt .line_img {
     position: relative;
     left: 60px;
     bottom: 10px;
+  } */
+  .lft_cnt .line_img {
+    margin-left: 130px;
+    margin-top: -20px;
   }
+  .lft_cnt img { 
+    position: initial;
+  }
+  .lft_cnt {
+    position: absolute;
+    top: 130px;
+    left: -235px;
+}
   .mdl_cnt .line_img {
      position: relative;
      left: 25px;
@@ -1412,7 +1431,7 @@ footer .addr_txt img{
     line-height: 78px;
   }
   .gt_spc_top  {
-    margin-top: 350px;
+    padding-top: 350px;
   }
   .input_tag input {
     padding: 15px 30px 15px 10px;
@@ -1524,7 +1543,7 @@ footer .addr_txt img{
 }
 
 @media (max-width: 1024px){
-   .mdl_cnt, .d-flex.rgt_cnt, .d-flex.lft_cnt { 
+   .mdl_cnt, .d-flex.rgt_cnt, .d-flex.lft_cnt, .lft_cnt { 
     display: none !important;
   }
   .packing_slider_cnt {
@@ -1541,15 +1560,10 @@ footer .addr_txt img{
     display: block;
   }
   .cpb_crd .cpb_crd_cnt{ 
-    position: relative;
+    /* position: relative; */
     margin: 0px;
   }
-  .cpb_crd p {
-    min-height: 160px;
-  }
-  .cpb_crd h3 {
-    min-height: 100px;
-  }
+  
 }
 
 @media screen and (max-width: 991px) {
@@ -1644,7 +1658,7 @@ footer .addr_txt img{
     padding: 50px 0;
   }
   .gt_spc_top { 
-     margin-top: 30px;
+     padding-top: 30px;
   }
   .global_thinking {
     background-position: top right;
@@ -1722,6 +1736,16 @@ h2 br{
 }
 
 @media screen and (max-width: 768px){
+  /* .cpb_crd p {
+    min-height: 160px;
+  }
+  .cpb_crd h3 {
+    min-height: 100px;
+  } */
+  .cpb_crd {
+    background-color: #fff;
+    height: 500px;
+  }
   .cpy_txt{
     text-align: center;
   }
@@ -1954,10 +1978,13 @@ h2 br{
   .slider_section {
     padding-top: 130px;
   }
-  
-  /* .product_slider .swiper-horizontal .swiper-button-next, .product_slider .swiper-horizontal .swiper-button-next {
-    top: inherit !important
-  } */
+}
+
+@media screen and (max-width: 380px){
+  h2.slider_caption, h1.bnr_titl {
+    font-size: 40px;
+    line-height: 48px;
+  }
 }
 
 @media screen and (max-height: 600px) {

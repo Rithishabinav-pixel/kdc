@@ -63,15 +63,21 @@ export default function PackageSwiper({}) {
 
               </div>
 
-              <div className="d-flex lft_cnt" data-aos="fade-right">
- 
-                    <p>
-                    Designed for controlled dispensing, pump formats support easy handling and consistent product use across varied product types. 
-                    </p>
+      
 
-                    <img className="line_img" src="../assets/img/blu-line.svg" alt="Right Arrow" />
+                  <div className="lft_cnt" data-aos="fade-right" data-aos-offset="50">
+  
+                  <p>
+                  Designed for controlled dispensing, pump formats support easy handling and consistent product use across varied product types. 
+                  </p>
 
-              </div>
+                  <img className="line_img" src="../assets/img/blu-line.svg" alt="Right Arrow" />
+
+                  </div>
+
+             
+
+              
 
               <div className="mdl_cnt" data-aos="fade-down">
 
