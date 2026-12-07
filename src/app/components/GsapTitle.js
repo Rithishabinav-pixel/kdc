@@ -34,8 +34,8 @@ export default function GsapTitle({ children, className = "" }) {
                 duration: 2,
                 scrollTrigger: {
                   trigger: gsaptitle.current,
-                  start: "top 80%",
-                  end: "top 40%",
+                  start: "top 84%",
+                  end: "top 55%",
                   scrub: true,
                   // markers: true,
                   // pin: true,
