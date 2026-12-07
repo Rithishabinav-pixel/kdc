@@ -6,6 +6,7 @@ import { Autoplay, Pagination, Navigation } from "swiper/modules";
 import "swiper/css";
 import "swiper/css/pagination";
 import "swiper/css/navigation";
+import Image from "next/image";
 
 
 
@@ -53,7 +54,7 @@ export default function PackageSwiper({}) {
             
           <div className="swipercard">
 
-              <img src="../assets/img/package_img_1.webp" alt="" className="packing_img"/>
+              <Image width={750} height={483} src="/assets/img/package_img_1.webp" alt="" className="packing_img"/>
 
               <div className="packing_slider_cnt">
 
@@ -65,13 +66,13 @@ export default function PackageSwiper({}) {
 
       
 
-                  <div className="lft_cnt" data-aos="fade-right" data-aos-offset="50">
+                  <div className="lft_cnt" data-aos="fade-right" data-aos-offset="-50">
   
                   <p>
                   Designed for controlled dispensing, pump formats support easy handling and consistent product use across varied product types. 
                   </p>
 
-                  <img className="line_img" src="../assets/img/blu-line.svg" alt="Right Arrow" />
+                  <Image width={219} height={36} className="line_img" src="../assets/img/blu-line.svg" alt="Right Arrow" />
 
                   </div>
 
@@ -85,7 +86,7 @@ export default function PackageSwiper({}) {
                     Designed for easy access, with function and form in balance. 
                     </p>
 
-                    <img className="line_img" src="../assets/img/dw-line.svg" alt="Right Arrow" />
+                    <Image width={36} height={155} className="line_img" src="../assets/img/dw-line.svg" alt="Right Arrow" />
 
               </div>
                
@@ -107,7 +108,7 @@ export default function PackageSwiper({}) {
 
           <div className="swipercard">
 
-              <img src="../assets/img/package_img_two.webp" alt="" className="packing_img"/>
+              <Image width={750} height={483} src="/assets/img/package_img_two.webp" alt="" className="packing_img"/>
 
               <div className="packing_slider_cnt">
 

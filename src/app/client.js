@@ -1016,7 +1016,7 @@ This partnership bridges global innovation with local market needs, enabling the
 
           <div className="row  justify-content-between align-items-end">
 
-            <div className="col-lg-12 col-xl-3" data-aos="fade-right" data-aos-delay="0">
+            <div className="col-lg-12 col-xl-3" data-aos="fade-right" data-aos-offset="-50">
 
                 <div className="mbl_vw">
 

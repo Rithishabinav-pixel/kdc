@@ -731,6 +731,7 @@ footer .social_link li img{
 }
 .package_sliders .packing_img{
    width: 100%;
+   height: auto;
 }
 .package_sliders .swiper-slide-active {
    display: flex;
