@@ -1568,7 +1568,9 @@ footer .addr_txt img{
 }
 
 @media screen and (max-width: 991px) {
-
+  .gt_spc_tops {
+    padding-top: 25px;
+  }
   .arrw_two ~ p {
     margin-left: 0px;
   }
