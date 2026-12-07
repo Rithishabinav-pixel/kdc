@@ -149,7 +149,7 @@ export default function Header(){
                      <li><Link href="/" onClick={() => setIsopen(false)}>Home</Link></li>
                      <li><Link href="/about" onClick={() => setIsopen(false)}>About Us</Link></li>
                      <li><Link href="/innovation" onClick={() => setIsopen(false)}>Innovation</Link></li>
-                     <li><Link href="/products" onClick={() => setIsopen(false)}>Products</Link></li>
+                     <li><a href="/products" onClick={() => setIsopen(false)}>Products</a></li>
                      <li><Link href="/infrastructure" onClick={() => setIsopen(false)}>Infrastructure</Link></li>
                      <li><Link href="/contact-us" onClick={() => setIsopen(false)}>Contact Us</Link></li>
 

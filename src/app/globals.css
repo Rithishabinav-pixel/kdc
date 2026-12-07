@@ -1249,7 +1249,14 @@ footer .addr_txt img{
   margin-top: 5px;
   font-size: 12px;
 }
-
+.lft_cnt {
+  
+}
+.lft_cnt img {
+  position: absolute;
+  bottom: 40px;
+  left: 100%;
+}
 
 
 
@@ -1324,11 +1331,23 @@ footer .addr_txt img{
   .international_Expertise .container .row .mrg_tp_spc_one {
     margin-top: 500px;
   }
-  .lft_cnt .line_img {
+  /* .lft_cnt .line_img {
     position: relative;
     left: 60px;
     bottom: 10px;
+  } */
+  .lft_cnt .line_img {
+    margin-left: 130px;
+    margin-top: -20px;
   }
+  .lft_cnt img { 
+    position: initial;
+  }
+  .lft_cnt {
+    position: absolute;
+    top: 130px;
+    left: -235px;
+}
   .mdl_cnt .line_img {
      position: relative;
      left: 25px;
@@ -1524,7 +1543,7 @@ footer .addr_txt img{
 }
 
 @media (max-width: 1024px){
-   .mdl_cnt, .d-flex.rgt_cnt, .d-flex.lft_cnt { 
+   .mdl_cnt, .d-flex.rgt_cnt, .d-flex.lft_cnt, .lft_cnt { 
     display: none !important;
   }
   .packing_slider_cnt {
