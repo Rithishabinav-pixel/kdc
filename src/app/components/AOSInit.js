@@ -1,47 +1,46 @@
+
 "use client";
 
-import { useEffect, useLayoutEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { usePathname } from "next/navigation";
+import { useEffect } from "react";
 
 export default function AOSInit() {
-
-
   const pathname = usePathname();
 
-
-useLayoutEffect(() => {
-  const timer = setTimeout(() => {
+  useEffect(() => {
     AOS.init({
       duration: 1000,
       once: false,
     });
 
-    AOS.refreshHard();
-  }, 1000);
+    // Wait until browser completes layout
+    const timer = setTimeout(() => {
+      AOS.refreshHard();
+    }, 500);
 
-  return () => clearTimeout(timer);
-}, [pathname]);
+    // Refresh after images load
+    const handleLoad = () => {
+      AOS.refreshHard();
+    };
 
+    window.addEventListener("load", handleLoad);
 
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("load", handleLoad);
+    };
+  }, []);
 
-  //   useLayoutEffect(() => {
-  //     AOS.init({
-  //       duration: 1000,
-  //       once: false,
-  //     });
-  //   }, []);
-  
-  //   useEffect(()=>{
-  //     AOS.refresh();
-  //   },[pathname])
-  
-  //   return null;
+  // Refresh on route change
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      AOS.refreshHard();
+    }, 500);
 
-  // }
+    return () => clearTimeout(timer);
+  }, [pathname]);
 
+  return null;
 }
-
-
-  
