@@ -11,35 +11,37 @@ export default function AOSInit() {
   const pathname = usePathname();
 
 
-// useLayoutEffect(() => {
-//   const timer = setTimeout(() => {
-//     AOS.init({
-//       duration: 1000,
-//       once: false,
-//     });
+useLayoutEffect(() => {
+  const timer = setTimeout(() => {
+    AOS.init({
+      duration: 1000,
+      once: false,
+    });
 
-//     AOS.refreshHard();
-//   }, 1000);
+    AOS.refreshHard();
+  }, 1000);
 
-//   return () => clearTimeout(timer);
-// }, [pathname]);
+  return () => clearTimeout(timer);
+}, [pathname]);
 
 
 
-    useLayoutEffect(() => {
-      AOS.init({
-        duration: 1000,
-        once: false,
-      });
-    }, []);
+  //   useLayoutEffect(() => {
+  //     AOS.init({
+  //       duration: 1000,
+  //       once: false,
+  //     });
+  //   }, []);
   
-    useEffect(()=>{
-      AOS.refresh();
-    },[pathname])
+  //   useEffect(()=>{
+  //     AOS.refresh();
+  //   },[pathname])
   
-    return null;
+  //   return null;
 
-  }
+  // }
+
+}
 
 
   
