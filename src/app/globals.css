@@ -394,7 +394,7 @@ h2.slider_caption, h1.bnr_titl {
   background-size: cover;
 }
 .gt_spc_top {
-  margin-top: 500px;
+  padding-top: 500px;
 }
 .product_sliders, .package_slider{
   padding: 0px 0px 0px calc((100vw - 1530px) / 2);
@@ -1412,7 +1412,7 @@ footer .addr_txt img{
     line-height: 78px;
   }
   .gt_spc_top  {
-    margin-top: 350px;
+    padding-top: 350px;
   }
   .input_tag input {
     padding: 15px 30px 15px 10px;
@@ -1639,7 +1639,7 @@ footer .addr_txt img{
     padding: 50px 0;
   }
   .gt_spc_top { 
-     margin-top: 30px;
+     padding-top: 30px;
   }
   .global_thinking {
     background-position: top right;
