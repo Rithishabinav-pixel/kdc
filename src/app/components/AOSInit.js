@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { usePathname } from "next/navigation";
@@ -11,7 +11,7 @@ export default function AOSInit() {
   const pathname = usePathname();
 
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     AOS.init({
       duration: 1000,
       once: false,
