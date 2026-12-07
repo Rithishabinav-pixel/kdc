@@ -377,7 +377,7 @@ export default function Home() {
 
                      </div>
                         
-                      <p data-aos="fade-up" data-aos-delay={isMobile ? "0" : "2200"}>kdc/one brings global formulation, innovation and packaging design expertise to help brands develop distinctive beauty and personal care products. Its technical expertise supports product development and premium packaging solutions. </p>
+                      <p data-aos="fade-up" data-aos-delay={isMobile ? "0" : "1100"}>kdc/one brings global formulation, innovation and packaging design expertise to help brands develop distinctive beauty and personal care products. Its technical expertise supports product development and premium packaging solutions. </p>
 
                   </div>
                   
@@ -402,7 +402,7 @@ export default function Home() {
 
                      {/* <Image src="/assets/img/arrow-one.svg"  alt="Arrow" width={270} height={30}/> */}
                         
-                      <p data-aos="fade-left"  data-aos-delay={isMobile ? "0" : "2200"}>Clarion brings knowledge of the Indian market and manufacturing experience, supporting Beauty and Personal Care brands with locally relevant solutions. Together, these strengths address evolving consumer needs and market opportunities.</p>
+                      <p data-aos="fade-left"  data-aos-delay={isMobile ? "0" : "1100"}>Clarion brings knowledge of the Indian market and manufacturing experience, supporting Beauty and Personal Care brands with locally relevant solutions. Together, these strengths address evolving consumer needs and market opportunities.</p>
 
                   </div>
 
@@ -1016,7 +1016,7 @@ This partnership bridges global innovation with local market needs, enabling the
 
           <div className="row  justify-content-between align-items-end">
 
-            <div className="col-lg-12 col-xl-3" data-aos="fade-right">
+            <div className="col-lg-12 col-xl-3" data-aos="fade-right" data-aos-delay="0">
 
                 <div className="mbl_vw">
 
@@ -1070,7 +1070,7 @@ This partnership bridges global innovation with local market needs, enabling the
 
             </div>
 
-            <div className="col-lg-12 col-xl-3 order-1 order-sm-3" data-aos="fade-left">
+            <div className="col-lg-12 col-xl-3 order-1 order-sm-3" data-aos="fade-left" data-aos-delay="0">
 
               <div className="mbl_vw">
 

@@ -53,7 +53,7 @@ export default function CommonSwiper({slides}) {
 
               <img src={slide.img} alt={slide.title} width="100%"/>
 
-              <Link href="/products" ><span>{slide.title}</span>  <img className="line_img" src="../../assets/img/right_arrow_icn.svg" alt="Right Arrow" /></Link>
+              <a href="/products" ><span>{slide.title}</span>  <img className="line_img" src="../../assets/img/right_arrow_icn.svg" alt="Right Arrow" /></a>
 
           </div>
 

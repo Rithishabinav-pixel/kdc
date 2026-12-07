@@ -1169,8 +1169,8 @@ footer .addr_txt img{
 .international_Expertise .arrw_two:has(+ .aos-init.aos-animate) .drawLoop, .international_Expertise .arrw_one:has(+ .aos-init.aos-animate) .drawLoop{
   stroke-dasharray: 123;
   stroke-dashoffset: 123;
-  animation: drawLoop 15s linear forwards;
-  animation-delay: 1.2s;
+  animation: drawLoop 8s linear forwards;
+  animation-delay: .5s;
 }
 #myPath {
   stroke-width: 2px;
@@ -1196,7 +1196,7 @@ footer .addr_txt img{
 
 .international_Expertise .arrw_two:has(+ .aos-init.aos-animate) .crc_two, .international_Expertise .arrw_one:has(+ .aos-init.aos-animate) .crc_two {
   transform: scale(0);
-  animation: cri_two .5s linear forwards;
+  animation: cri_two .2s linear forwards;
   transform-origin: 20px 20px;
 }
 @keyframes cri_two{

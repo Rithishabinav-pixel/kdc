@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useLayoutEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import { usePathname } from "next/navigation";
@@ -11,16 +11,37 @@ export default function AOSInit() {
   const pathname = usePathname();
 
 
-  useEffect(() => {
+useEffect(() => {
+  const timer = setTimeout(() => {
     AOS.init({
       duration: 1000,
       once: false,
     });
-  }, []);
 
-  useEffect(()=>{
-    AOS.refresh();
-  },[pathname])
+    AOS.refreshHard();
+  }, 1000);
 
-  return null;
+  return () => clearTimeout(timer);
+}, [pathname]);
+
+
+  // const timer = setTimeout(()=>{
+
+  //   useLayoutEffect(() => {
+  //     AOS.init({
+  //       duration: 1000,
+  //       once: false,
+  //     });
+  //   }, []);
+  
+  //   useLayoutEffect(()=>{
+  //     AOS.refresh();
+  //   },[pathname])
+  
+  //   return null;
+
+  // }, 1000)
+
+
+  
 }
