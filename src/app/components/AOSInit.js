@@ -11,7 +11,7 @@ export default function AOSInit() {
   const pathname = usePathname();
 
 
-useEffect(() => {
+useLayoutEffect(() => {
   const timer = setTimeout(() => {
     AOS.init({
       duration: 1000,
