@@ -65,7 +65,7 @@ export default function PackageSwiper({}) {
 
       
 
-                  <div className="lft_cnt" data-aos="fade-right">
+                  <div className="lft_cnt" data-aos="fade-right" data-aos-offset="50">
   
                   <p>
                   Designed for controlled dispensing, pump formats support easy handling and consistent product use across varied product types. 

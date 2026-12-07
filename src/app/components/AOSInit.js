@@ -16,7 +16,6 @@ useLayoutEffect(() => {
     AOS.init({
       duration: 1000,
       once: false,
-      offset: 50
     });
 
     AOS.refreshHard();
