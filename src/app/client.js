@@ -661,11 +661,11 @@ export default function Home() {
 
             </div>
 
-            <div className="col-lg-4 d-flex flex-column-reverse">
+            <div className="col-lg-4">
 
-              <div className="gt_spc_top" data-aos="fade-left">
+              <div className="gt_spc_top">
 
-                <p className="cmmn_txt"> kdc/one Clarion Beauty combines kdc/one’s extensive formulation library across skincare and haircare, world-class R&D capabilities and global innovation expertise with Clarion’s deep understanding of the Indian market and established manufacturing footprint serving leading Indian and multinational brands.<br /><br />
+                <p className="cmmn_txt" data-aos="fade-left"> kdc/one Clarion Beauty combines kdc/one’s extensive formulation library across skincare and haircare, world-class R&D capabilities and global innovation expertise with Clarion’s deep understanding of the Indian market and established manufacturing footprint serving leading Indian and multinational brands.<br /><br />
 This partnership bridges global innovation with local market needs, enabling the development of differentiated, high-performance formulations tailored to Indian and Asian consumers, while creating a strong platform for beauty innovation and manufacturing excellence in India.
 </p>
 
